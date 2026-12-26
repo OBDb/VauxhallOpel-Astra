@@ -1,0 +1,9 @@
+# Synthetic decoder checks for Astra K B16DTH 1.6 CDTI 136 without stop-start.
+command_id: 7E0.7E8.2220F8|f=2016;2017;2018
+test_cases:
+- expected_values:
+    ASTRA_K_REGEN_TEMP: -40.0
+  response: '7E8056220F80000'
+- expected_values:
+    ASTRA_K_REGEN_TEMP: 470.1
+  response: '7E8056220F813ED'

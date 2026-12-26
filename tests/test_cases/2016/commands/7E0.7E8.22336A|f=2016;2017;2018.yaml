@@ -1,0 +1,9 @@
+# Synthetic decoder checks for Astra K B16DTH 1.6 CDTI 136 without stop-start.
+command_id: 7E0.7E8.22336A|f=2016;2017;2018
+test_cases:
+- expected_values:
+    ASTRA_K_SOOT_CODE: 0.0
+  response: '7E80462336A00'
+- expected_values:
+    ASTRA_K_SOOT_CODE: 98.0
+  response: '7E80462336A62'

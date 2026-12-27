@@ -2946,13 +2946,29 @@
   "signals": [
     {"id": "ASTRA_DPF_TIME_SINCE_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 8738, "mul": 2, "div": 15, "unit": "minutes" }, "name": "Diesel particulate filter time since regeneration"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F4"}, "freq": 1, "filter": { "from": 2015, "to": 2022 },
+  "signals": [
+    {"id": "ASTRA_DPF_DP_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter pressure sensor, raw"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F5"}, "freq": 30, "filter": { "from": 2015, "to": 2022 },
+  "signals": [
+    {"id": "ASTRA_DPF_QTY_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter calculated quantity, raw"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F7"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
   "signals": [
     {"id": "ASTRA_DPF_AVG_MILEAGE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Diesel particulate filter average mileage between regenerations"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F8"}, "freq": 5, "filter": { "from": 2015, "to": 2022 },
+  "signals": [
+    {"id": "ASTRA_DPF_REGEN_T", "path": "Engine.DPF", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Particulate filter inlet temperature for regeneration, estimated"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F9"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
   "signals": [
     {"id": "ASTRA_DPF_AVG_REGEN_DUR", "path": "Engine", "fmt": { "len": 8, "max": 2040, "mul": 8, "unit": "seconds" }, "name": "Diesel particulate filter average regeneration duration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20FA"}, "freq": 5, "filter": { "from": 2015, "to": 2022 },
+  "signals": [
+    {"id": "ASTRA_DPF_REGEN", "path": "Engine.DPF", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Particulate filter regenerating"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20FD"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
   "signals": [
@@ -3057,6 +3073,14 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "289D"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
   "signals": [
     {"id": "ASTRA_GEAR_SHIFT_SENS_ON", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear shift sensor on"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3035"}, "freq": 1, "filter": { "from": 2015, "to": 2022 },
+  "signals": [
+    {"id": "ASTRA_DPF_DP_V_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter pressure sensor voltage, raw first byte"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3039"}, "freq": 30, "filter": { "from": 2015, "to": 2022 },
+  "signals": [
+    {"id": "ASTRA_DPF_REGEN_DIST", "path": "Engine.DPF", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since particulate filter regeneration"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "303A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
   "signals": [
@@ -3281,6 +3305,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3352"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
   "signals": [
     {"id": "ASTRA_ADBLUE_P_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Diesel exhaust fluid pressure sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "336A"}, "freq": 30, "filter": { "from": 2015, "to": 2022 },
+  "signals": [
+    {"id": "ASTRA_DPF_SOOT_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter soot load, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3371"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
   "signals": [

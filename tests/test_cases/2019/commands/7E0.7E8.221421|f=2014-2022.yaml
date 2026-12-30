@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221421|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_TEST_CRANK: 0
+  response: '7E8056214210000'
+- expected_values:
+    ASTRA_TEST_CRANK: 1011
+  response: 7E80562142103F3
+- expected_values:
+    ASTRA_TEST_CRANK: 2794
+  response: 7E8056214210AEA

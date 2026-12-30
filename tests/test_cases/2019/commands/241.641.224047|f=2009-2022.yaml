@@ -1,0 +1,8 @@
+command_id: 241.641.224047|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_BRAKE_SENS: 0.25
+  response: '641056240470100'
+- expected_values:
+    ASTRA_BCM_BRAKE_SENS: 0.25098
+  response: '641056240470101'

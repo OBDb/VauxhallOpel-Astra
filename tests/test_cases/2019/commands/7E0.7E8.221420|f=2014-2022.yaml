@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221420|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_CAM_SPD_SENS: 0
+  response: '7E8056214200000'
+- expected_values:
+    ASTRA_CAM_SPD_SENS: 1279
+  response: 7E80562142004FF
+- expected_values:
+    ASTRA_CAM_SPD_SENS: 2773
+  response: 7E8056214200AD5

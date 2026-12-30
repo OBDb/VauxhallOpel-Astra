@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2212BC|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 9.41176
+  response: 7E8046212BC18
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 12.94118
+  response: 7E8046212BC21
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 13.33333
+  response: 7E8046212BC22
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 14.5098
+  response: 7E8046212BC25
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 15.29412
+  response: 7E8046212BC27
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 17.64706
+  response: 7E8046212BC2D
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 18.82353
+  response: 7E8046212BC30
+- expected_values:
+    ASTRA_ACCEL_PEDAL_SIG_E: 21.96078
+  response: 7E8046212BC38

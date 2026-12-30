@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22208A|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_BOOST_INT_P: 27.71875
+  response: 7E80562208A0377
+- expected_values:
+    ASTRA_BOOST_INT_P: 40.125
+  response: 7E80562208A0504
+- expected_values:
+    ASTRA_BOOST_INT_P: 95.625
+  response: 7E80562208A0BF4
+- expected_values:
+    ASTRA_BOOST_INT_P: 117.84375
+  response: 7E80562208A0EBB

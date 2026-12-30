@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22002D|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_EGR_DEV_SET: 0
+  response: 7E80462002D80

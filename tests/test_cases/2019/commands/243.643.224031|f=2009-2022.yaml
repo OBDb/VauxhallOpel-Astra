@@ -1,0 +1,20 @@
+command_id: 243.643.224031|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ABS_STEER_WHL_ANG: 2
+  response: '643056240310002'
+- expected_values:
+    ASTRA_ABS_STEER_WHL_ANG: 58
+  response: 64305624031003A
+- expected_values:
+    ASTRA_ABS_STEER_WHL_ANG: 5010
+  response: '643056240311392'
+- expected_values:
+    ASTRA_ABS_STEER_WHL_ANG: 6916
+  response: 643056240311B04
+- expected_values:
+    ASTRA_ABS_STEER_WHL_ANG: 7399
+  response: 643056240311CE7
+- expected_values:
+    ASTRA_ABS_STEER_WHL_ANG: 65511
+  response: 64305624031FFE7

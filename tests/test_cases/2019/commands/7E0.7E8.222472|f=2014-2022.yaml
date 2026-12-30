@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222472|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_BAT_V_HIGH_RES: 11.8785
+  response: 7E8056224725CCD
+- expected_values:
+    ASTRA_BAT_V_HIGH_RES: 14.4645
+  response: '7E8056224727101'
+- expected_values:
+    ASTRA_BAT_V_HIGH_RES: 14.9495
+  response: 7E80562247274CB

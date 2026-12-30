@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22303A|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_EGT1: 10.7
+  response: 7E80562303A01FB
+- expected_values:
+    ASTRA_EGT1: 11.9
+  response: 7E80562303A0207
+- expected_values:
+    ASTRA_EGT1: 241.3
+  response: 7E80562303A0AFD
+- expected_values:
+    ASTRA_EGT1: 321.6
+  response: 7E80562303A0E20

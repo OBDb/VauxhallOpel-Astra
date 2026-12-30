@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22289C|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_ENGAGED_GEAR: 9.80392
+  response: 7E80462289C19
+- expected_values:
+    ASTRA_ENGAGED_GEAR: 50.19608
+  response: 7E80462289C80
+- expected_values:
+    ASTRA_ENGAGED_GEAR: 90.19608
+  response: 7E80462289CE6

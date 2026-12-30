@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220031|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_DIST_SINCE_DTC_CLEAR: 55200
+  response: 7E805620031D7A0

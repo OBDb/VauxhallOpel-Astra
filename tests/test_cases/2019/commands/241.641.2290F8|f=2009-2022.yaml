@@ -1,0 +1,17 @@
+command_id: 241.641.2290F8|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 47.26635
+  response: 641056290F83C80
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 47.65698
+  response: 641056290F83D00
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 48.04761
+  response: 641056290F83D80
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 48.43824
+  response: 641056290F83E00
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 65.00038
+  response: 641056290F85333

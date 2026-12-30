@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.223039|f=2015-2022
+test_cases:
+- expected_values:
+    ASTRA_DPF_REGEN_DIST: 49478
+  response: 7E805623039C146
+- expected_values:
+    ASTRA_DPF_REGEN_DIST: 49479
+  response: 7E805623039C147
+- expected_values:
+    ASTRA_DPF_REGEN_DIST: 49480
+  response: 7E805623039C148
+- expected_values:
+    ASTRA_DPF_REGEN_DIST: 49481
+  response: 7E805623039C149
+- expected_values:
+    ASTRA_DPF_REGEN_DIST: 49482
+  response: 7E805623039C14A

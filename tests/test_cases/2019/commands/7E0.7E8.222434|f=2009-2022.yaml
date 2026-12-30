@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ECM_AXLE_TQ_DRIVER_REQ: -37
+  response: 7E80562243457E1
+- expected_values:
+    ASTRA_ECM_AXLE_TQ_DRIVER_REQ: 0
+  response: '7E8056224345806'
+- expected_values:
+    ASTRA_ECM_AXLE_TQ_DRIVER_REQ: 493
+  response: 7E80562243459F3
+- expected_values:
+    ASTRA_ECM_AXLE_TQ_DRIVER_REQ: 1376
+  response: 7E8056224345D66

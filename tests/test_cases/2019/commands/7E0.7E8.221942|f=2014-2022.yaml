@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221942|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_VSS_HIGH_RES: 0
+  response: '7E8056219420000'
+- expected_values:
+    ASTRA_VSS_HIGH_RES: 65.57559
+  response: 7E8056219423BFE

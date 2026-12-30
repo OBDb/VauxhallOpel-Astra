@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2220FA|f=2015-2022
+test_cases:
+- expected_values:
+    ASTRA_DPF_REGEN: 0
+  response: 7E8046220FA00

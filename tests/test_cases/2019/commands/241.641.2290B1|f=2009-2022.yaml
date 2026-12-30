@@ -1,0 +1,23 @@
+command_id: 241.641.2290B1|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_BAT_V: 11.83984
+  response: 641056290B12F5C
+- expected_values:
+    ASTRA_BCM_BAT_V: 14.48047
+  response: 641056290B139EC
+- expected_values:
+    ASTRA_BCM_BAT_V: 14.48242
+  response: 641056290B139EE
+- expected_values:
+    ASTRA_BCM_BAT_V: 14.49121
+  response: 641056290B139F7
+- expected_values:
+    ASTRA_BCM_BAT_V: 14.51758
+  response: 641056290B13A12
+- expected_values:
+    ASTRA_BCM_BAT_V: 14.52637
+  response: 641056290B13A1B
+- expected_values:
+    ASTRA_BCM_BAT_V: 14.91992
+  response: 641056290B13BAE

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22147F|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_LAMBDA_1_HEATER: 0
+  response: 7E80462147F00
+- expected_values:
+    ASTRA_LAMBDA_1_HEATER: 40
+  response: 7E80462147F66

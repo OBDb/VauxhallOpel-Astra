@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220034|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_LAMBDA_1_RAT: 0.90988
+  response: 7E80762003474777F5D
+- expected_values:
+    ASTRA_LAMBDA_1_RAT: 1.00992
+  response: 7E80762003481457FFA
+- expected_values:
+    ASTRA_LAMBDA_1_RAT: 1.0162
+  response: '7E80762003482138000'
+- expected_values:
+    ASTRA_LAMBDA_1_RAT: 1.99
+  response: 7E807620034FFFF8398

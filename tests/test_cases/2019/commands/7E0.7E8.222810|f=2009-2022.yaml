@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.222810|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 0
+  response: '7E80462281000'
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 10.19608
+  response: 7E8046228101A
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 12.94118
+  response: '7E80462281021'
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 18.43137
+  response: 7E8046228102F
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 20.78431
+  response: '7E80462281035'
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 21.17647
+  response: '7E80462281036'
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 23.13725
+  response: 7E8046228103B
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 24.31373
+  response: 7E8046228103E
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 25.4902
+  response: '7E80462281041'
+- expected_values:
+    ASTRA_THROTTLE_POS_CALC_V2: 31.76471
+  response: '7E80462281051'

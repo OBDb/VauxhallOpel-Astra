@@ -1,0 +1,11 @@
+command_id: 241.641.228057|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_241: 0
+  response: '641056280570000'
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_241: 0
+  response: '641056280570018'
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_241: 0
+  response: 64105628057B118

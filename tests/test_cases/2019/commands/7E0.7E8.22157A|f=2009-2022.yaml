@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22157A|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_CYL_1_KNOCK: 0
+    ASTRA_CYL_2_KNOCK: 0
+    ASTRA_CYL_3_KNOCK: 0
+    ASTRA_CYL_4_KNOCK: 0
+  response: 7E80562157A0000

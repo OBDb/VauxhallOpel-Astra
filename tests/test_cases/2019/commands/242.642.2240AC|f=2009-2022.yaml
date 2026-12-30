@@ -1,0 +1,20 @@
+command_id: 242.642.2240AC|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_STEER_DRIVER_DEMAND: 270
+  response: 642056240AC010E
+- expected_values:
+    ASTRA_STEER_DRIVER_DEMAND: 2091
+  response: 642056240AC082B
+- expected_values:
+    ASTRA_STEER_DRIVER_DEMAND: 64899
+  response: 642056240ACFD83
+- expected_values:
+    ASTRA_STEER_DRIVER_DEMAND: 65415
+  response: 642056240ACFF87
+- expected_values:
+    ASTRA_STEER_DRIVER_DEMAND: 65463
+  response: 642056240ACFFB7
+- expected_values:
+    ASTRA_STEER_DRIVER_DEMAND: 65495
+  response: 642056240ACFFD7

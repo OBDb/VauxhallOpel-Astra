@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2220D0|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_IGN_INPUT_ON_OFF_V2: 0
+  response: 7E8046220D000
+- expected_values:
+    ASTRA_IGN_INPUT_ON_OFF_V2: 128
+  response: 7E8046220D080
+- expected_values:
+    ASTRA_IGN_INPUT_ON_OFF_V2: 192
+  response: 7E8046220D0C0

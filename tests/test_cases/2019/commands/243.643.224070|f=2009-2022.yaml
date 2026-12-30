@@ -1,0 +1,8 @@
+command_id: 243.643.224070|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.43137
+  response: '6430462407016'
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.45098
+  response: '6430462407017'

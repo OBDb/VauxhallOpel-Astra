@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2220F7|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_DPF_AVG_MILEAGE: 8448
+  response: 7E8056220F72100

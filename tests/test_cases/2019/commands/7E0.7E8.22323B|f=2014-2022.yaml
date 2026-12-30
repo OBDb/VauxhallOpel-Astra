@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22323B|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_ACCEL_PEDAL_RELEASED_D: 0.96078
+  response: 7E80462323B31

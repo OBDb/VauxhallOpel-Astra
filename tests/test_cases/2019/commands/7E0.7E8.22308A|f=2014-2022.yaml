@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22308A|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_FUEL_CMD_P: 0
+  response: 7E80562308A0000
+- expected_values:
+    ASTRA_FUEL_CMD_P: 32.95
+  response: 7E80562308A0CDF
+- expected_values:
+    ASTRA_FUEL_CMD_P: 33.62
+  response: 7E80562308A0D22

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222065|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_OVERSPEED_ODO: 0
+  response: '7E8056220650000'

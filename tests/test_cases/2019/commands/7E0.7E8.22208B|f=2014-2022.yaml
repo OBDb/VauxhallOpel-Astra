@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22208B|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_TEST_BOOST_VACUUM: 0
+  response: 7E80562208B0000
+- expected_values:
+    ASTRA_TEST_BOOST_VACUUM: 2047
+  response: 7E80562208BFFFF

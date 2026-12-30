@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222478|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_BAT_ST_HEALTH: 72.15686
+  response: 7E804622478B8

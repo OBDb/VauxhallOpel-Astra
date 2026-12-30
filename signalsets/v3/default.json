@@ -1,121 +1,121 @@
 { "commands": [
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4005"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4005"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TID_FL", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Front left tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4006"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4006"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TID_FR", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Front right tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4007"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4007"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TID_RR", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Rear right tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4008"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4008"}, "freq": 3600, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TID_RL", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Rear left tire sensor ID"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4047"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "4047"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_BRAKE_SENS", "path": "Control", "fmt": { "len": 16, "max": 64, "mul": 64, "div": 65535, "unit": "volts" }, "name": "Brake sensor reference"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5005"}, "freq": 15, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5005"}, "freq": 15, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TP_FL_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5006"}, "freq": 15, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5006"}, "freq": 15, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TP_FR_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5007"}, "freq": 15, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5007"}, "freq": 15, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TP_RR_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5008"}, "freq": 15, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "5008"}, "freq": 15, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TP_RL_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "8057"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "8057"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_BRAKE_LIGHTS_241", "path": "Control", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "scalar" }, "name": "Brake lights"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "9027"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "9027"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_RAIN_SENS", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "Rain sensor"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B1"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90B1"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 63.99, "div": 1024, "unit": "volts" }, "name": "Battery voltage"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B2"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90B2"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_AMBIENT_LIGHT", "path": "Lights", "fmt": { "len": 16, "max": 64, "mul": 64, "div": 65535, "unit": "volts" }, "name": "Ambient light sensor"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90B3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_OUTDOOR_LIGHTING", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Outdoor lighting condition"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B6"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90B6"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_BRAKE_LIGHTS_RIGHT_PWM", "path": "Control", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Brake lights right PWM"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B7"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90B7"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_BRAKE_LIGHTS", "path": "Control", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Brake lights left PWM"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C2"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90C2"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_ILLUMINATION", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Illumination of emergency button"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90C3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_LOW_BEAM_LEFT", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Low beam left PWM"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C4"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90C4"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_LOW_BEAM_RIGHT", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Low beam right PWM"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C5"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90C5"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_SIDE_LIGHT_LEFT", "path": "Lights", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Side light left PWM"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C7"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90C7"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_SIDE_LIGHT_RIGHT", "path": "Lights", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Side light right PWM"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90F8"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "90F8"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Battery state of charge, body module"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "C05C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_TIRE_LEFT_FRONT", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire left front signal quality"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05D"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "C05D"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_TIRE_LEFT_REAR", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire left rear signal quality"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05E"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "C05E"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_TIRE_RIGHT_FRONT", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire right front signal quality"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05F"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "C05F"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_TIRE_RIGHT_REAR", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire right rear signal quality"}
   ]},
-{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "CA43"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "241", "rax": "641", "cmd": {"22": "CA43"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BCM_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 16, "max": 64, "mul": 64, "div": 65535, "unit": "volts" }, "name": "Brake pedal position sensor"}
   ]},
-{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "401B"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "242", "rax": "642", "cmd": {"22": "401B"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_STEER_T_CALC", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "STEER temperature calculated"}
   ]},
-{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "4074"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "242", "rax": "642", "cmd": {"22": "4074"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_STEER_STEER_ANG_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "STEER steering angle, raw count"}
   ]},
-{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "40AC"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "242", "rax": "642", "cmd": {"22": "40AC"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_STEER_DRIVER_DEMAND", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "STEER driver demand torque, raw count"}
   ]},
@@ -123,43 +123,43 @@
   "signals": [
     {"id": "ASTRA_STEER_BACKUP_SYSTEM", "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "STEER backup system calibration status"}
   ]},
-{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "40BD"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "242", "rax": "642", "cmd": {"22": "40BD"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_STEER_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "STEER vehicle speed"}
   ]},
-{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "8078"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "242", "rax": "642", "cmd": {"22": "8078"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_STEER_BAT_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "STEER battery voltage"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "402D"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "402D"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_V", "path": "Control", "fmt": { "len": 8, "max": 17.08, "mul": 67, "div": 1000, "unit": "volts" }, "name": "Anti-lock brake voltage"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "402F"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "402F"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_REQUIRED_TQ", "path": "Control", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Anti-lock brake required torque"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4030"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4030"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_TRANSMITTED_TQ", "path": "Control", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Anti-lock brake transmitted torque"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4031"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4031"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_STEER_WHL_ANG", "path": "Control", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Anti-lock brake steering wheel angle, raw count"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4051"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4051"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FL_WHL_SPD", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4052"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4052"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FR_WHL_SPD", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4053"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4053"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_RR_WHL_SPD", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4054"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4054"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_RL_WHL_SPD", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
@@ -175,20 +175,20 @@
   "signals": [
     {"id": "ASTRA_ABS_YAW_RATE_SIG", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake yaw rate signal"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4070"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4070"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_P_SENS", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake pressure sensor"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4071"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4071"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_PMP_V", "path": "Control", "fmt": { "len": 8, "max": 17.08, "mul": 67, "div": 1000, "unit": "volts" }, "name": "Anti-lock brake pump voltage"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4075"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4075"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_BRAKE_PEDAL",     "path": "Control", "fmt": {          "len": 1, "max": 1, "unit": "scalar" }, "name": "Anti-lock brake brake pedal pressed"},
     {"id": "ASTRA_ABS_LOW_BRAKE_FLUID", "path": "Control", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "Anti-lock brake low brake fluid"}
   ]},
-{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4159"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "243", "rax": "643", "cmd": {"22": "4159"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_VACUUM_SENS", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake vacuum sensor"}
   ]},
@@ -2235,83 +2235,83 @@
   "signals": [
     {"id": "ASTRA_L_DRIVE_SEL_V", "path": "Control", "fmt": { "len": 16, "max": 65535, "unit": "millivolts" }, "name": "Drive mode selector input voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0004"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0004"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ENG_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Engine, load"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0005"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0005"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ECT", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "000B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_INT_MAP", "path": "Engine", "fmt": { "len": 8, "max": 300, "mul": 20, "div": 17, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "000C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_RPM", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000D"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "000D"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000F"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "000F"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IAT_1", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "0010"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "0010"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "gramsPerSecond" }, "name": "Mass airflow sensor", "suggestedMetric": "massAirFlow"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0021"}, "freq": 30, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0021"}, "freq": 30, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DIST_MIL_ON", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance with MIL on"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0023"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0023"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FUEL_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "unknown" }, "name": "Fuel rail pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "002C"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "002C"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EGR_TGT_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Exhaust gas recirculation, target position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "002D"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "002D"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EGR_DEV_SET", "path": "Engine", "fmt": { "len": 8, "max": 99.21, "min": -100, "mul": 25, "div": 32, "add": -100, "unit": "percent" }, "name": "Exhaust gas recirculation deviation from the set"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "002F"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "002F"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FLI", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel remaining", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0030"}, "freq": 3600, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0030"}, "freq": 3600, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_WARM_UPS_AFTER_ERROR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "unknown" }, "name": "Warm-ups after error reset"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0031"}, "freq": 3600, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0031"}, "freq": 3600, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DIST_SINCE_DTC_CLEAR", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since DTC clear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0033"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0033"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_ATMOSPERIC_P", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Absolute atmospheric pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0034"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0034"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_LAMBDA_1_RAT", "path": "Engine", "fmt": { "len": 16, "max": 1.99, "div": 32768, "unit": "scalar" }, "name": "Lambda 1 ratio"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0042"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0042"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CTRL_MODULE_V", "path": "Battery", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Control module voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0046"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0046"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_AAT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0052"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0052"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ETHANOL_CONTENT_FUEL", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Ethanol content of fuel"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "005C"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "005C"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EOT", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
@@ -2319,43 +2319,43 @@
   "signals": [
     {"id": "ASTRA_FUEL_RATE", "path": "Fuel", "fmt": { "len": 16, "max": 3276.75, "mul": 500, "div": 10000, "unit": "liters" }, "name": "Fuel consumption rate"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "009D"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "009D"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TOTAL_FUEL_CONSUMPTION_RATE", "path": "Fuel", "fmt": { "len": 16, "max": 1310.7, "mul": 200, "div": 10000, "unit": "gramsPerSecond" }, "name": "Total fuel consumption rate"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1122"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1122"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_RADIATOR_FAN_SPD_RAW", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Radiator fan speed, raw count"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1123"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1123"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_AC_CLU_CMD", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air conditioning clutch, commanded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1124"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1124"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ECM_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal position circuit signal"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1127"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1127"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_LOW_OIL_P", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Low oil pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1130"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1130"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IGN_RELAY_COMMAND", "path": "Engine", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "scalar" }, "name": "Ignition relay command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1131"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1131"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TEST_FUEL_PMP_RELAY", "path": "Fuel", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "scalar" }, "name": "Fuel pump relay test"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1141"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1141"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IGN_1_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition 1 voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1144"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1144"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CABIN_AC_HIGH_SIDE_V", "path": "Engine", "fmt": { "len": 8, "max": 5.1, "div": 50, "unit": "volts" }, "name": "Cabin A/C high side sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1145"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1145"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_HEATED_OXYGEN_SENS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "millivolts" }, "name": "Heated oxygen sensor"}
   ]},
@@ -2363,27 +2363,27 @@
   "signals": [
     {"id": "ASTRA_EGR_V", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Exhaust gas recirculation voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114D"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "114D"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_GEN_ROTOR_EXCITATION", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Generator, rotor excitation"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1152"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1152"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EGR_POS_SENS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Exhaust gas recirculation position sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1154"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1154"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EOT_CALC", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Calculated engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1155"}, "freq": 30, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1155"}, "freq": 30, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FLI_SENS", "path": "Fuel", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Fuel level sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1157"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1157"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BRAKE_BOOSTER_SENS", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Brake booster sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "115C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "115C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EOP_2", "path": "Engine", "fmt": { "len": 8, "max": 131.39, "min": -21.6, "mul": 3, "div": 5, "add": -21.6, "nullmax": 131.39, "unit": "psi" }, "name": "Engine oil pressure 2", "description": "Reads 0 psi at the sensor's zero-pressure floor, raw 36; the 0.6 psi slope is not yet checked against a gauge."}
   ]},
@@ -2423,7 +2423,7 @@
   "signals": [
     {"id": "ASTRA_FUEL_INJECTION_C4", "path": "Fuel", "fmt": { "len": 16, "max": 1000, "mul": 1000, "div": 65535, "unit": "milliseconds" }, "name": "Fuel injection, cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "119C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "119C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TRACTION_CTRL_IGN", "path": "Engine", "fmt": { "len": 8, "max": 90, "mul": 6, "div": 17, "unit": "degrees" }, "name": "Traction control, ignition delay"}
   ]},
@@ -2439,11 +2439,11 @@
   "signals": [
     {"id": "ASTRA_REMAINING_OIL_LIFE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Remaining oil life"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11A1"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11A1"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_RUNTM", "path": "Clocks", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Time since engine start"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11A6"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11A6"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_KNOCK_RETARD", "path": "Engine", "fmt": { "len": 8, "max": 56.1, "mul": 22, "div": 100, "unit": "degrees" }, "name": "Knock retard"}
   ]},
@@ -2451,43 +2451,43 @@
   "signals": [
     {"id": "ASTRA_EGR_MIN_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Exhaust gas recirculation, minimum position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11C9"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11C9"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TGT_ENG_IDLE_RPM", "path": "Movement", "fmt": { "len": 8, "max": 2040, "mul": 8, "unit": "rpm" }, "name": "Target engine idle RPM"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1200"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1200"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TOTAL_MISFIRE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Total misfire"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1201"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1201"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MIS_HISTORY_1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1202"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1202"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MIS_HISTORY_2", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1203"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1203"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MIS_HISTORY_3", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1204"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1204"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MIS_HISTORY_4", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1205"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1205"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MISFIRES_C2_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1206"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1206"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MISFIRES_C1_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1207"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1207"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MISFIRES_C3_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1208"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1208"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MISFIRES_C4_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 4"}
   ]},
@@ -2507,67 +2507,67 @@
   "signals": [
     {"id": "ASTRA_THROTTLE_POS_RAW_CNT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Throttle position, raw count"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12BC"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12BC"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACCEL_PEDAL_SIG_E", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal signal e"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12BD"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12BD"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACCEL_PEDAL_SIG_D", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal signal d"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12C3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12C3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_INJECTOR_DUTY_CYCLE_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 983.025, "mul": 150, "div": 10000, "unit": "milliseconds" }, "name": "Injector duty cycle bank 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12D9"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12D9"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TOTAL_KNOCK_RETARD", "path": "Engine", "fmt": { "len": 8, "max": 114.75, "mul": 45, "div": 100, "unit": "degrees" }, "name": "Total knock retard"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12DA"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "12DA"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MAF_SENS_FREQUENCY", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "hertz" }, "name": "Mass air flow sensor, frequency"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "131F"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "131F"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACCEL_PEDAL_POS", "path": "Movement", "fmt": { "len": 16, "max": 1279, "mul": 5, "div": 256, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "132A"}, "freq": 30, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "132A"}, "freq": 30, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FLI_L", "path": "Fuel", "fmt": { "len": 16, "max": 1010, "min": -4.42, "mul": 387, "div": 25000, "add": -4.42728, "unit": "liters" }, "name": "Fuel level, liters"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "135F"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "135F"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MIL_CAUSE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "MIL cause"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "136B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "136B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_STARTER_COMMAND", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Starter command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "136C"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "136C"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FUEL_PMP_RELAY", "path": "Fuel", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Fuel pump relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "13AF"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "13AF"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_COOLING_FAN_MOTOR_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Cooling fan motor command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "13B5"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "13B5"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IDLING_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Idling time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "13C8"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "13C8"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_GEN_CMD_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Generator, commanded duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1420"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1420"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CAM_SPD_SENS", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Camshaft speed sensor, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1421"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1421"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TEST_CRANK", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "TEST crankshaft"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "146A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "146A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_LAMBDA_1_HEATER_ON", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Lambda 1 heater on"}
   ]},
@@ -2575,31 +2575,31 @@
   "signals": [
     {"id": "ASTRA_OIL_P", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "Oil pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1478"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1478"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ENG_CTRL_MODULE_V_5V_1", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1479"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1479"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ENG_CTRL_MODULE_V_5V_2", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "147B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "147B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_RADITOR_FAN_RELAY_3", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Radiator fan relay 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "147C"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "147C"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FUEL_CTRL_COMMAND_P", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Fuel control command pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "147F"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "147F"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_LAMBDA_1_HEATER", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Lambda 1 heater command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "148D"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "148D"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IGN_RELAY_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition relay voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150D"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "150D"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BRAKE_BOOSTER_P", "path": "Control", "fmt": { "len": 8, "max": 10.32, "mul": 81, "div": 2000, "unit": "kilopascal" }, "name": "Brake booster pressure"}
   ]},
@@ -2615,11 +2615,11 @@
   "signals": [
     {"id": "ASTRA_TURBO_BLADE_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Turbo blade position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1564"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1564"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_AC_HIGH_SIDE_P", "path": "Engine", "fmt": { "len": 8, "max": 515.1, "mul": 2.02, "unit": "psi" }, "name": "Air conditioning high side pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "157A"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "157A"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CYL_4_KNOCK", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "Cylinder 4 knock"},
     {"id": "ASTRA_CYL_3_KNOCK", "path": "Engine", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "scalar" }, "name": "Cylinder 3 knock"},
@@ -2642,11 +2642,11 @@
   "signals": [
     {"id": "ASTRA_BALANCE_RATE_CYL_4", "path": "Engine", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "add": -512, "unit": "scalar" }, "name": "Balance rate, cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1940"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1940"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ATF_T_VAR_1", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 1", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1942"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1942"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_VSS_HIGH_RES", "path": "Movement", "fmt": { "len": 16, "max": 279, "mul": 0.0042698, "unit": "kilometersPerHour" }, "name": "Vehicle speed, high resolution"}
   ]},
@@ -2698,55 +2698,55 @@
   "signals": [
     {"id": "ASTRA_ENG_TQ", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C1B"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1C1B"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EOP_CALC", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Calculated engine oil pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C38"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1C38"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_14V_POWER_MODULE", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "14V power module set point"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C39"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1C39"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_14V_APM_ENABLE", "path": "Engine", "fmt": { "len": 8, "max": 1.99, "div": 128, "unit": "scalar" }, "name": "14V auxiliary power module enable command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C47"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1C47"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_14V_POWER_MODULE_V", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "14V power module set point voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2000"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2000"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BOOST_P_SENS", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Boost, pressure sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2001"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2001"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BOOST_INT_VACUUM", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Boost, intake vacuum"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2006"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2006"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IAT_2_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2007"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2007"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ABS_P_SENS_7E0", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Absolute pressure sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "201B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CLU_PEDAL_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Clutch pedal sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "201C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CLU_PEDAL_DEPRESSED", "path": "Transmission", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Clutch pedal depressed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201E"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "201E"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CLU_PEDAL_RELEASE", "path": "Transmission", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Clutch pedal release threshold"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201F"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "201F"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CLU_PEDAL_POS", "path": "Transmission", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Clutch pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2020"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2020"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_MIL_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "MIL status"}
   ]},
@@ -2762,67 +2762,67 @@
   "signals": [
     {"id": "ASTRA_TURBO_BLADE_POS_SENS", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Turbo blade position sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2056"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2056"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ENG_CTRL_MODULE_V_5V_3", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2057"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2057"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ENG_CTRL_MODULE_V_5V_4", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "205E"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "205E"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_MAX", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Overspeed max value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "205F"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "205F"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Overspeed value"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2060"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2060"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_SPD", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Overspeed speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2061"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2061"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_ACCEL", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Overspeed accelerator pedal recorded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2063"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2063"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Overspeed gear recorded, raw count"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2064"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2064"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_MAF", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Overspeed, MAF recorded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2065"}, "freq": 30, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2065"}, "freq": 30, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_ODO", "path": "Movement", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "kilometers" }, "name": "Overspeed odometer recorded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2067"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2067"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CRUISE_CTRL_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control status"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2068"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2068"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TOT_ENG_ECU_OP_TIME", "path": "Engine", "fmt": { "len": 32, "max": 1193046, "div": 3600, "unit": "unknown" }, "name": "Total engine ECU operating time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2070"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2070"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_POWER_LIM_HISTORY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Power limitation history"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2072"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2072"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IAT_3", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "207E"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "207E"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IGN_POWER_MODE_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition power mode"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "208A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "208A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BOOST_INT_P", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilopascal" }, "name": "Boost, intake pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "208B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "208B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_TEST_BOOST_VACUUM", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilopascal" }, "name": "TEST boost vacuum, alternate"}
   ]},
@@ -2882,7 +2882,7 @@
   "signals": [
     {"id": "ASTRA_GLOW_PLUG_TEST", "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "Glow plug test passed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20D0"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20D0"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_IGN_INPUT_ON_OFF_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition input on/off/start"}
   ]},
@@ -2903,7 +2903,7 @@
     {"id": "ASTRA_WATER_FUEL_INDICATOR", "path": "Fuel", "fmt": {          "len": 1, "max": 1, "unit": "scalar" }, "name": "Water in fuel, indicator"},
     {"id": "ASTRA_WATER_FUEL",           "path": "Fuel", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "Water in fuel"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "20E3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "20E3"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BP_ACT", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "kilopascal" }, "name": "Boost pressure, actual", "suggestedMetric": "boostPressure"}
   ]},
@@ -2942,7 +2942,7 @@
   "signals": [
     {"id": "ASTRA_DPF_REGEN_PROCESS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter regeneration process"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F3"}, "freq": 30, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20F3"}, "freq": 30, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_TIME_SINCE_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 8738, "mul": 2, "div": 15, "unit": "minutes" }, "name": "Diesel particulate filter time since regeneration"}
   ]},
@@ -2954,19 +2954,19 @@
   "signals": [
     {"id": "ASTRA_DPF_QTY_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter calculated quantity, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F7"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20F7"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_AVG_MILEAGE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Diesel particulate filter average mileage between regenerations"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F8"}, "freq": 5, "filter": { "from": 2015, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20F8"}, "freq": 5, "filter": { "from": 2015, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_REGEN_T", "path": "Engine.DPF", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Particulate filter inlet temperature for regeneration, estimated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F9"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20F9"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_AVG_REGEN_DUR", "path": "Engine", "fmt": { "len": 8, "max": 2040, "mul": 8, "unit": "seconds" }, "name": "Diesel particulate filter average regeneration duration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20FA"}, "freq": 5, "filter": { "from": 2015, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20FA"}, "freq": 5, "filter": { "from": 2015, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_REGEN", "path": "Engine.DPF", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Particulate filter regenerating"}
   ]},
@@ -2974,71 +2974,71 @@
   "signals": [
     {"id": "ASTRA_LAMBDA_1_OXYGEN", "path": "Engine", "fmt": { "len": 16, "max": 21.69, "min": -12, "div": 1945, "add": -12, "unit": "percent" }, "name": "Lambda 1 oxygen concentration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2301"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2301"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_HUMIDITY", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Humidity"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "232C"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "232C"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_AIR_TEMP_AMBIENT_2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2344"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2344"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EOP_ABS", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Engine oil absolute pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2345"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2345"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EOP", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Engine oil pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2362"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2362"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_PMP_CMD_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Pump, commanded duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2364"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2364"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACTIVE_GRILLE", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Active grille shutter position command"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2366"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2366"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACTIVE_GRILLE_SHUTTER_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Active grille shutter position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "239B"}, "freq": 5, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "239B"}, "freq": 5, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACTIVE_GRILLE_COLD_T", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Active grille cold temperature mode"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "23A0"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "23A0"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2434"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2434"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ECM_AXLE_TQ_DRIVER_REQ", "path": "Engine", "fmt": { "len": 16, "max": 43001, "min": -22534, "add": -22534, "unit": "newtonMeters" }, "name": "Axle torque driver requested"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2472"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2472"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BAT_V_HIGH_RES", "path": "Battery", "fmt": { "len": 16, "max": 32.76, "div": 2000, "unit": "volts" }, "name": "Battery voltage, high resolution"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2475"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2475"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "amps" }, "name": "Battery current"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2476"}, "freq": 5, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2476"}, "freq": 5, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BAT_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2477"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2477"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BAT_ST_FUNCTION", "path": "Battery", "fmt": { "len": 8, "max": 12.75, "div": 20, "unit": "volts" }, "name": "Battery state of function"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2478"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2478"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BAT_ST_HEALTH", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Battery state of health"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2479"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2479"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Battery state of charge"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "247A"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "247A"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_HOOD_SWITCH", "path": "Doors", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Hood switch"}
   ]},
@@ -3062,31 +3062,31 @@
   "signals": [
     {"id": "ASTRA_VLV_CLOSING_COMMAND", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Valve closing command for piston cooling nozzles"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2810"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2810"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_THROTTLE_POS_CALC_V2", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "289C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "289C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ENGAGED_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Engaged gear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "289D"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "289D"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_GEAR_SHIFT_SENS_ON", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear shift sensor on"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3035"}, "freq": 1, "filter": { "from": 2015, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3035"}, "freq": 1, "filter": { "from": 2015, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_DP_V_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter pressure sensor voltage, raw first byte"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3039"}, "freq": 30, "filter": { "from": 2015, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3039"}, "freq": 30, "filter": { "from": 2015, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_REGEN_DIST", "path": "Engine.DPF", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since particulate filter regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "303A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "303A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EGT1", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "303B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "303B"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EGT2", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature 2"}
   ]},
@@ -3110,11 +3110,11 @@
   "signals": [
     {"id": "ASTRA_GLOW_PLUG_4_RES", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "ohms" }, "name": "Glow plug 4 resistance"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3088"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3088"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BOOST_P_SENS_7E0", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Boost pressure sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "308A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "308A"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_FUEL_CMD_P", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "unknown" }, "name": "Fuel, commanded pressure"}
   ]},
@@ -3182,7 +3182,7 @@
   "signals": [
     {"id": "ASTRA_ADBLUE_WARN_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel exhaust fluid warning level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3201"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3201"}, "freq": 0.25, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_CURRENT_GEAR_VAR_3", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear, variant 3"}
   ]},
@@ -3190,7 +3190,7 @@
   "signals": [
     {"id": "ASTRA_FUEL_T_SENS", "path": "Fuel", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Fuel temperature sensor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3210"}, "freq": 3600, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3210"}, "freq": 3600, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_CNT", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Overspeed counter"}
   ]},
@@ -3198,11 +3198,11 @@
   "signals": [
     {"id": "ASTRA_FUEL_T", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "mul": 50, "div": 100, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "321F"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "321F"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_RECORDED", "path": "Movement", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Overspeed recorded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3220"}, "freq": 1, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3220"}, "freq": 1, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_OVERSPEED_TOT_TIME", "path": "Movement", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "milliseconds" }, "name": "Overspeed total time"}
   ]},
@@ -3210,11 +3210,11 @@
   "signals": [
     {"id": "ASTRA_GLOW_PLUGS_CMD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Glow plugs, commanded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "323B"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "323B"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACCEL_PEDAL_RELEASED_D", "path": "Movement", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Accelerator pedal. released d threshold"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "323C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "323C"}, "freq": 0.25, "filter": { "from": 2014, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_ACCEL_PEDAL_RELEASED_E", "path": "Movement", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Accelerator pedal. released e threshold"}
   ]},
@@ -3246,11 +3246,11 @@
   "signals": [
     {"id": "ASTRA_DPF_DIST_SINCE_REGEN", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Diesel particulate filter distance since regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "328A"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "328A"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BP_DES", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "kilopascal" }, "name": "Boost pressure, desired"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3298"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3298"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_BOOST_P", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilopascal" }, "name": "Boost pressure"}
   ]},
@@ -3294,7 +3294,7 @@
   "signals": [
     {"id": "ASTRA_CYL_4_CORR", "path": "Engine", "fmt": { "len": 8, "max": 12.7, "min": -12.8, "div": 10, "sign": true, "unit": "unknown" }, "name": "Cylinder 4 correction"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3318"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "3318"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_EOP_CTRL_SOLENOID_VALVE_CMD", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Engine oil pressure control solenoid valve command"}
   ]},
@@ -3306,7 +3306,7 @@
   "signals": [
     {"id": "ASTRA_ADBLUE_P_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Diesel exhaust fluid pressure sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "336A"}, "freq": 30, "filter": { "from": 2015, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "336A"}, "freq": 30, "filter": { "from": 2015, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_DPF_SOOT_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter soot load, raw"}
   ]},
@@ -3395,7 +3395,7 @@
   "signals": [
     {"id": "ASTRA_SOOT_SENS_REGEN", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Soot sensor, regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "36A7"}, "freq": 30, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "36A7"}, "freq": 30, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_AIRFILT_LIFE", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Air filter life remaining"}
   ]},
@@ -3407,7 +3407,7 @@
   "signals": [
     {"id": "ASTRA_EO_LIFE_REMAINING", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine oil life remaining"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "905C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "905C"}, "freq": 1, "filter": { "from": 2009, "to": 2022 }, "dbgfilter": { "to": 2018, "from": 2020 },
   "signals": [
     {"id": "ASTRA_HOOD_POS", "path": "Doors", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Hood position"}
   ]},

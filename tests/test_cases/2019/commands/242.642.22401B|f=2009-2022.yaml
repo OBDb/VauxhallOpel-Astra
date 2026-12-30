@@ -1,0 +1,20 @@
+command_id: 242.642.22401B|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_STEER_T_CALC: 15
+  response: 6420462401B37
+- expected_values:
+    ASTRA_STEER_T_CALC: 24
+  response: 6420462401B40
+- expected_values:
+    ASTRA_STEER_T_CALC: 28
+  response: 6420462401B44
+- expected_values:
+    ASTRA_STEER_T_CALC: 31
+  response: 6420462401B47
+- expected_values:
+    ASTRA_STEER_T_CALC: 32
+  response: 6420462401B48
+- expected_values:
+    ASTRA_STEER_T_CALC: 33
+  response: 6420462401B49

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220010|fc=1,f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_MAF: 0
+  response: '7E8056200100000'
+- expected_values:
+    ASTRA_MAF: 2.38
+  response: 7E80562001000EE
+- expected_values:
+    ASTRA_MAF: 5.59
+  response: 7E805620010022F
+- expected_values:
+    ASTRA_MAF: 9.9
+  response: 7E80562001003DE
+- expected_values:
+    ASTRA_MAF: 11.02
+  response: 7E805620010044E
+- expected_values:
+    ASTRA_MAF: 13.45
+  response: '7E8056200100541'

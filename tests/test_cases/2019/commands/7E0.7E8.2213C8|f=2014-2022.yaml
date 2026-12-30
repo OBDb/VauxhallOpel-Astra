@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2213C8|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 0
+  response: 7E8046213C800
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 15.29412
+  response: 7E8046213C827
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 76.07843
+  response: 7E8046213C8C2
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 76.47059
+  response: 7E8046213C8C3
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 76.86275
+  response: 7E8046213C8C4
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 77.2549
+  response: 7E8046213C8C5
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 77.64706
+  response: 7E8046213C8C6
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 78.03922
+  response: 7E8046213C8C7
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 81.56863
+  response: 7E8046213C8D0
+- expected_values:
+    ASTRA_GEN_CMD_DUTY: 85.88235
+  response: 7E8046213C8DB

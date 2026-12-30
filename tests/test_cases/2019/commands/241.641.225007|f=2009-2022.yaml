@@ -1,0 +1,17 @@
+command_id: 241.641.225007|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_TP_RR_241: 217.25
+  response: 641056250070D94
+- expected_values:
+    ASTRA_TP_RR_241: 220
+  response: 641056250070DC0
+- expected_values:
+    ASTRA_TP_RR_241: 222.75
+  response: 641056250070DEC
+- expected_values:
+    ASTRA_TP_RR_241: 225.5
+  response: '641056250070E18'
+- expected_values:
+    ASTRA_TP_RR_241: 233.75
+  response: 641056250070E9C

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220030|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_WARM_UPS_AFTER_ERROR: 255
+  response: 7E804620030FF

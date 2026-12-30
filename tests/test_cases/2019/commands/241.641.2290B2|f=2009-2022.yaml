@@ -1,0 +1,5 @@
+command_id: 241.641.2290B2|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_AMBIENT_LIGHT: 64
+  response: 641056290B2FFFF

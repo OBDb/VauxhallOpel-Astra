@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22000B|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_INT_MAP: 15.29412
+  response: 7E80462000B0D
+- expected_values:
+    ASTRA_INT_MAP: 82.35294
+  response: 7E80462000B46

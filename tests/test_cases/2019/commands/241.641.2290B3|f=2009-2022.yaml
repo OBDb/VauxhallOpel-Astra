@@ -1,0 +1,8 @@
+command_id: 241.641.2290B3|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_OUTDOOR_LIGHTING: 0
+  response: 641046290B300
+- expected_values:
+    ASTRA_BCM_OUTDOOR_LIGHTING: 1
+  response: 641046290B301

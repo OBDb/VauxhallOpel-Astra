@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220052|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ETHANOL_CONTENT_FUEL: 7.84314
+  response: '7E80462005214'

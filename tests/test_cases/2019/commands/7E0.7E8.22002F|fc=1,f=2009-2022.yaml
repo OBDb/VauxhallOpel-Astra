@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22002F|fc=1,f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_FLI: 42.7451
+  response: 7E80462002F6D
+- expected_values:
+    ASTRA_FLI: 43.92157
+  response: 7E80462002F70
+- expected_values:
+    ASTRA_FLI: 45.09804
+  response: 7E80462002F73
+- expected_values:
+    ASTRA_FLI: 46.66667
+  response: 7E80462002F77
+- expected_values:
+    ASTRA_FLI: 47.05882
+  response: 7E80462002F78
+- expected_values:
+    ASTRA_FLI: 48.23529
+  response: 7E80462002F7B

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.223088|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.27451
+  response: '7E80462308841'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.29412
+  response: '7E80462308842'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.31373
+  response: '7E80462308843'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.33333
+  response: '7E80462308844'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.35294
+  response: '7E80462308845'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.37255
+  response: '7E80462308846'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.41176
+  response: '7E80462308848'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.43137
+  response: '7E80462308849'
+- expected_values:
+    ASTRA_BOOST_P_SENS_7E0: 1.56863
+  response: '7E80462308850'

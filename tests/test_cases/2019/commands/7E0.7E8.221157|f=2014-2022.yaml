@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221157|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 3.66667
+  response: 7E804621157BB
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 3.82353
+  response: 7E804621157C3
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 4.03922
+  response: 7E804621157CE
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 4.17647
+  response: 7E804621157D5
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 4.2549
+  response: 7E804621157D9
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 4.27451
+  response: 7E804621157DA
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 4.29412
+  response: 7E804621157DB
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_SENS: 4.31373
+  response: 7E804621157DC

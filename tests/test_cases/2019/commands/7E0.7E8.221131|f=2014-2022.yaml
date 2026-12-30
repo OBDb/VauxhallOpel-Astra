@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221131|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_TEST_FUEL_PMP_RELAY: 0
+  response: '7E80462113100'
+- expected_values:
+    ASTRA_TEST_FUEL_PMP_RELAY: 1
+  response: '7E80462113104'
+- expected_values:
+    ASTRA_TEST_FUEL_PMP_RELAY: 1
+  response: 7E8046211310C
+- expected_values:
+    ASTRA_TEST_FUEL_PMP_RELAY: 1
+  response: '7E80462113144'
+- expected_values:
+    ASTRA_TEST_FUEL_PMP_RELAY: 1
+  response: 7E804621131C4
+- expected_values:
+    ASTRA_TEST_FUEL_PMP_RELAY: 1
+  response: 7E804621131CC

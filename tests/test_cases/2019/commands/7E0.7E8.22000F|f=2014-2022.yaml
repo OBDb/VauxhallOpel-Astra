@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22000F|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_IAT_1: 13
+  response: 7E80462000F35
+- expected_values:
+    ASTRA_IAT_1: 14
+  response: 7E80462000F36
+- expected_values:
+    ASTRA_IAT_1: 15
+  response: 7E80462000F37
+- expected_values:
+    ASTRA_IAT_1: 16
+  response: 7E80462000F38
+- expected_values:
+    ASTRA_IAT_1: 19
+  response: 7E80462000F3B

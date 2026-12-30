@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220021|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_DIST_MIL_ON: 0
+  response: '7E8056200210000'

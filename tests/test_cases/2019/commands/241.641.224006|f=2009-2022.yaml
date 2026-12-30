@@ -1,0 +1,5 @@
+command_id: 241.641.224006|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_TID_FR: 1342333112
+  response: 64107624006500260B8

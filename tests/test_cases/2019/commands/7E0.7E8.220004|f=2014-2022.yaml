@@ -4,5 +4,5 @@ test_cases:
     ASTRA_ENG_LOAD: 0
   response: '7E80462000400'
 - expected_values:
-    ASTRA_ENG_LOAD: 61.96078
-  response: 7E8046200049E
+    ASTRA_ENG_LOAD: 100
+  response: 7E804620004FF

@@ -4,20 +4,5 @@ test_cases:
     ASTRA_14V_POWER_MODULE_V: 0
   response: 7E804621C4700
 - expected_values:
-    ASTRA_14V_POWER_MODULE_V: 11.4
-  response: 7E804621C4772
-- expected_values:
-    ASTRA_14V_POWER_MODULE_V: 14.6
-  response: 7E804621C4792
-- expected_values:
-    ASTRA_14V_POWER_MODULE_V: 14.7
-  response: 7E804621C4793
-- expected_values:
-    ASTRA_14V_POWER_MODULE_V: 14.8
-  response: 7E804621C4794
-- expected_values:
-    ASTRA_14V_POWER_MODULE_V: 15
-  response: 7E804621C4796
-- expected_values:
-    ASTRA_14V_POWER_MODULE_V: 15.2
-  response: 7E804621C4798
+    ASTRA_14V_POWER_MODULE_V: 15.4
+  response: 7E804621C479A

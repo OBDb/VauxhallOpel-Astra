@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ASTRA_IGN_POWER_MODE_V2: 2
   response: 7E80462207E02
+- expected_values:
+    ASTRA_IGN_POWER_MODE_V2: 3
+  response: 7E80462207E03

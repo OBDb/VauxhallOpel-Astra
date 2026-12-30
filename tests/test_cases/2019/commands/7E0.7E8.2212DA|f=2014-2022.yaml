@@ -4,8 +4,8 @@ test_cases:
     ASTRA_MAF_SENS_FREQUENCY: 0
   response: 7E8056212DA0000
 - expected_values:
-    ASTRA_MAF_SENS_FREQUENCY: 2007
-  response: 7E8056212DA07D7
+    ASTRA_MAF_SENS_FREQUENCY: 2026
+  response: 7E8056212DA07EA
 - expected_values:
     ASTRA_MAF_SENS_FREQUENCY: 2634
   response: 7E8056212DA0A4A

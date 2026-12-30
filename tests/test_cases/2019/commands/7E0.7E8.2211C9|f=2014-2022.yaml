@@ -4,14 +4,23 @@ test_cases:
     ASTRA_TGT_ENG_IDLE_RPM: 776
   response: 7E8046211C961
 - expected_values:
+    ASTRA_TGT_ENG_IDLE_RPM: 808
+  response: 7E8046211C965
+- expected_values:
     ASTRA_TGT_ENG_IDLE_RPM: 896
   response: 7E8046211C970
+- expected_values:
+    ASTRA_TGT_ENG_IDLE_RPM: 944
+  response: 7E8046211C976
 - expected_values:
     ASTRA_TGT_ENG_IDLE_RPM: 952
   response: 7E8046211C977
 - expected_values:
     ASTRA_TGT_ENG_IDLE_RPM: 1000
   response: 7E8046211C97D
+- expected_values:
+    ASTRA_TGT_ENG_IDLE_RPM: 1248
+  response: 7E8046211C99C
 - expected_values:
     ASTRA_TGT_ENG_IDLE_RPM: 1384
   response: 7E8046211C9AD

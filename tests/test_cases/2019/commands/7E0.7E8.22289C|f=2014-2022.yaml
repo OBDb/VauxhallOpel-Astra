@@ -4,6 +4,9 @@ test_cases:
     ASTRA_ENGAGED_GEAR: 9.80392
   response: 7E80462289C19
 - expected_values:
+    ASTRA_ENGAGED_GEAR: 49.01961
+  response: 7E80462289C7D
+- expected_values:
     ASTRA_ENGAGED_GEAR: 50.19608
   response: 7E80462289C80
 - expected_values:

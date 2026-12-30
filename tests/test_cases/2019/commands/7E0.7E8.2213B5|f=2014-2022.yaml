@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2213B5|f=2014-2022
 test_cases:
 - expected_values:
-    ASTRA_IDLING_TIME: 26
-  response: 7E8056213B5001A
+    ASTRA_IDLING_TIME: 1
+  response: 7E8056213B50001
 - expected_values:
     ASTRA_IDLING_TIME: 65535
   response: 7E8056213B5FFFF

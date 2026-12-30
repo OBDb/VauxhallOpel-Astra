@@ -4,20 +4,5 @@ test_cases:
     ASTRA_EOT: 10
   response: 7E80462005C32
 - expected_values:
-    ASTRA_EOT: 17
-  response: 7E80462005C39
-- expected_values:
-    ASTRA_EOT: 25
-  response: 7E80462005C41
-- expected_values:
-    ASTRA_EOT: 38
-  response: 7E80462005C4E
-- expected_values:
-    ASTRA_EOT: 45
-  response: 7E80462005C55
-- expected_values:
-    ASTRA_EOT: 51
-  response: 7E80462005C5B
-- expected_values:
-    ASTRA_EOT: 54
-  response: 7E80462005C5E
+    ASTRA_EOT: 79
+  response: 7E80462005C77

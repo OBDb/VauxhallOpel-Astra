@@ -4,5 +4,5 @@ test_cases:
     ASTRA_DPF_DP_V_RAW: 16
   response: '7E80462303510'
 - expected_values:
-    ASTRA_DPF_DP_V_RAW: 34
-  response: '7E80462303522'
+    ASTRA_DPF_DP_V_RAW: 40
+  response: '7E80462303528'

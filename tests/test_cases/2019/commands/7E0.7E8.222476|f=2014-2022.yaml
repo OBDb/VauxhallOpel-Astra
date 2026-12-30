@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ASTRA_BAT_T: 137
   response: 7E804622476B1
+- expected_values:
+    ASTRA_BAT_T: 138
+  response: 7E804622476B2

@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221144|f=2009-2022
 test_cases:
 - expected_values:
-    ASTRA_CABIN_AC_HIGH_SIDE_V: 0.66
-  response: '7E80462114421'
+    ASTRA_CABIN_AC_HIGH_SIDE_V: 0.64
+  response: '7E80462114420'
 - expected_values:
-    ASTRA_CABIN_AC_HIGH_SIDE_V: 1.08
-  response: '7E80462114436'
+    ASTRA_CABIN_AC_HIGH_SIDE_V: 2.12
+  response: 7E8046211446A

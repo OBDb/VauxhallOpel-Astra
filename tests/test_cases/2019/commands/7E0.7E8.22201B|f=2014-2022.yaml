@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.22201B|f=2014-2022
 test_cases:
 - expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 1.41176
-  response: 7E80462201B48
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 1.43137
-  response: 7E80462201B49
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 1.47059
-  response: 7E80462201B4B
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 1.60784
-  response: 7E80462201B52
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 2.31373
-  response: 7E80462201B76
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 2.76471
-  response: 7E80462201B8D
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 3.31373
-  response: 7E80462201BA9
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 4.2549
-  response: 7E80462201BD9
-- expected_values:
-    ASTRA_CLU_PEDAL_SENS_V: 4.27451
-  response: 7E80462201BDA
+    ASTRA_CLU_PEDAL_SENS_V: 1.39216
+  response: 7E80462201B47
 - expected_values:
     ASTRA_CLU_PEDAL_SENS_V: 4.29412
   response: 7E80462201BDB

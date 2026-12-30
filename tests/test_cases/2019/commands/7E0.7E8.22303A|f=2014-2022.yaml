@@ -4,11 +4,11 @@ test_cases:
     ASTRA_EGT1: 10.7
   response: 7E80562303A01FB
 - expected_values:
-    ASTRA_EGT1: 11.9
-  response: 7E80562303A0207
+    ASTRA_EGT1: 164.8
+  response: 7E80562303A0800
 - expected_values:
     ASTRA_EGT1: 241.3
   response: 7E80562303A0AFD
 - expected_values:
-    ASTRA_EGT1: 321.6
-  response: 7E80562303A0E20
+    ASTRA_EGT1: 396.4
+  response: 7E80562303A110C

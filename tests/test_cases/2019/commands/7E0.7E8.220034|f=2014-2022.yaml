@@ -1,14 +1,20 @@
 command_id: 7E0.7E8.220034|f=2014-2022
 test_cases:
 - expected_values:
-    ASTRA_LAMBDA_1_RAT: 0.90988
-  response: 7E80762003474777F5D
+    ASTRA_LAMBDA_1_RAT: 0.8877
+  response: 7E80762003471A07F37
 - expected_values:
-    ASTRA_LAMBDA_1_RAT: 1.00992
-  response: 7E80762003481457FFA
+    ASTRA_LAMBDA_1_RAT: 0.99243
+  response: 7E8076200347F087FE5
+- expected_values:
+    ASTRA_LAMBDA_1_RAT: 1.01523
+  response: 7E80762003481F37FFF
 - expected_values:
     ASTRA_LAMBDA_1_RAT: 1.0162
   response: '7E80762003482138000'
 - expected_values:
     ASTRA_LAMBDA_1_RAT: 1.99
-  response: 7E807620034FFFF8398
+  response: 7E807620034FFFF827C
+- expected_values:
+    ASTRA_LAMBDA_1_RAT: 1.99
+  response: 7E807620034FFFF836F

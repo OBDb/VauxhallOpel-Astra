@@ -4,6 +4,9 @@ test_cases:
     ASTRA_LAMBDA_1_HEATER_ON: 0
   response: 7E80462146A15
 - expected_values:
+    ASTRA_LAMBDA_1_HEATER_ON: 0
+  response: 7E80462146A3D
+- expected_values:
     ASTRA_LAMBDA_1_HEATER_ON: 1
   response: 7E80462146A95
 - expected_values:

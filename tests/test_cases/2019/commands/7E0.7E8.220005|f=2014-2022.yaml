@@ -4,5 +4,5 @@ test_cases:
     ASTRA_ECT: 10
   response: '7E80462000532'
 - expected_values:
-    ASTRA_ECT: 67
-  response: 7E8046200056B
+    ASTRA_ECT: 84
+  response: 7E8046200057C

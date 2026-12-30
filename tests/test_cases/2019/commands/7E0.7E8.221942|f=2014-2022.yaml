@@ -4,5 +4,8 @@ test_cases:
     ASTRA_VSS_HIGH_RES: 0
   response: '7E8056219420000'
 - expected_values:
+    ASTRA_VSS_HIGH_RES: 64.97355
+  response: 7E8056219423B71
+- expected_values:
     ASTRA_VSS_HIGH_RES: 65.57559
   response: 7E8056219423BFE

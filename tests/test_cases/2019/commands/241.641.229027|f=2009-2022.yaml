@@ -5,4 +5,7 @@ test_cases:
   response: '6410462902702'
 - expected_values:
     ASTRA_BCM_RAIN_SENS: 0
+  response: '6410462902706'
+- expected_values:
+    ASTRA_BCM_RAIN_SENS: 0
   response: '6410462902707'

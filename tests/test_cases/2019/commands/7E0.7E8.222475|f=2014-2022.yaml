@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.222475|f=2014-2022
 test_cases:
 - expected_values:
-    ASTRA_BAT_CURRENT: 81
-  response: '7E8056224750051'
+    ASTRA_BAT_CURRENT: 47
+  response: 7E805622475002F
 - expected_values:
-    ASTRA_BAT_CURRENT: 242
-  response: 7E80562247500F2
+    ASTRA_BAT_CURRENT: 516
+  response: '7E8056224750204'
 - expected_values:
-    ASTRA_BAT_CURRENT: 534
-  response: '7E8056224750216'
+    ASTRA_BAT_CURRENT: 65267
+  response: 7E805622475FEF3
 - expected_values:
     ASTRA_BAT_CURRENT: 65380
   response: 7E805622475FF64

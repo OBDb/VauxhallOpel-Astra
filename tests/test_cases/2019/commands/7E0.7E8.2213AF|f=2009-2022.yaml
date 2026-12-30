@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ASTRA_COOLING_FAN_MOTOR_CMD: 0
   response: 7E8046213AF00
+- expected_values:
+    ASTRA_COOLING_FAN_MOTOR_CMD: 34.90196
+  response: 7E8046213AF59

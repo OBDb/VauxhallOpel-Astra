@@ -7,5 +7,8 @@ test_cases:
     ASTRA_TP_FL_241: 228.25
   response: '641056250050E44'
 - expected_values:
+    ASTRA_TP_FL_241: 231
+  response: '641056250050E70'
+- expected_values:
     ASTRA_TP_FL_241: 239.25
   response: 641056250050EF4

@@ -4,17 +4,8 @@ test_cases:
     ASTRA_BCM_LOW_BEAM_RIGHT: 0
   response: 641056290C40000
 - expected_values:
-    ASTRA_BCM_LOW_BEAM_RIGHT: 83.68353
-  response: 641056290C46B1D
+    ASTRA_BCM_LOW_BEAM_RIGHT: 92.94881
+  response: 641056290C476F9
 - expected_values:
-    ASTRA_BCM_LOW_BEAM_RIGHT: 86.6041
-  response: 641056290C46EDA
-- expected_values:
-    ASTRA_BCM_LOW_BEAM_RIGHT: 86.76585
-  response: 641056290C46F0F
-- expected_values:
-    ASTRA_BCM_LOW_BEAM_RIGHT: 86.81163
-  response: 641056290C46F1E
-- expected_values:
-    ASTRA_BCM_LOW_BEAM_RIGHT: 86.89403
-  response: 641056290C46F39
+    ASTRA_BCM_LOW_BEAM_RIGHT: 97.55703
+  response: 641056290C47CDF

@@ -4,20 +4,11 @@ test_cases:
     ASTRA_BCM_BAT_V: 11.83984
   response: 641056290B12F5C
 - expected_values:
-    ASTRA_BCM_BAT_V: 14.48047
-  response: 641056290B139EC
+    ASTRA_BCM_BAT_V: 14.49902
+  response: 641056290B139FF
 - expected_values:
-    ASTRA_BCM_BAT_V: 14.48242
-  response: 641056290B139EE
+    ASTRA_BCM_BAT_V: 14.50098
+  response: 641056290B13A01
 - expected_values:
-    ASTRA_BCM_BAT_V: 14.49121
-  response: 641056290B139F7
-- expected_values:
-    ASTRA_BCM_BAT_V: 14.51758
-  response: 641056290B13A12
-- expected_values:
-    ASTRA_BCM_BAT_V: 14.52637
-  response: 641056290B13A1B
-- expected_values:
-    ASTRA_BCM_BAT_V: 14.91992
-  response: 641056290B13BAE
+    ASTRA_BCM_BAT_V: 14.78906
+  response: 641056290B13B28

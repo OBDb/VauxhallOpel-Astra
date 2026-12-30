@@ -4,8 +4,8 @@ test_cases:
     ASTRA_FUEL_CMD_P: 0
   response: 7E80562308A0000
 - expected_values:
-    ASTRA_FUEL_CMD_P: 32.95
-  response: 7E80562308A0CDF
+    ASTRA_FUEL_CMD_P: 30.6
+  response: 7E80562308A0BF4
 - expected_values:
     ASTRA_FUEL_CMD_P: 33.62
   response: 7E80562308A0D22

@@ -5,4 +5,7 @@ test_cases:
   response: '7E80462112700'
 - expected_values:
     ASTRA_LOW_OIL_P: 0
+  response: '7E80462112710'
+- expected_values:
+    ASTRA_LOW_OIL_P: 0
   response: '7E80462112718'

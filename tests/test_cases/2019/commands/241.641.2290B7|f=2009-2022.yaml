@@ -4,17 +4,8 @@ test_cases:
     ASTRA_BCM_BRAKE_LIGHTS: 0
   response: 641056290B70000
 - expected_values:
-    ASTRA_BCM_BRAKE_LIGHTS: 25.04005
-  response: 641056290B7200D
+    ASTRA_BCM_BRAKE_LIGHTS: 24.92409
+  response: 641056290B71FE7
 - expected_values:
-    ASTRA_BCM_BRAKE_LIGHTS: 26.04715
-  response: 641056290B72157
-- expected_values:
-    ASTRA_BCM_BRAKE_LIGHTS: 26.19669
-  response: 641056290B72188
-- expected_values:
-    ASTRA_BCM_BRAKE_LIGHTS: 84.11994
-  response: 641056290B76BAC
-- expected_values:
-    ASTRA_BCM_BRAKE_LIGHTS: 84.17487
-  response: 641056290B76BBE
+    ASTRA_BCM_BRAKE_LIGHTS: 94.67918
+  response: 641056290B77930

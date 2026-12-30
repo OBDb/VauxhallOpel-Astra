@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.221124|f=2009-2022
 test_cases:
 - expected_values:
+    ASTRA_ECM_BRAKE_PEDAL_POS: 64
+  response: '7E80462112440'
+- expected_values:
     ASTRA_ECM_BRAKE_PEDAL_POS: 80
   response: '7E80462112450'
+- expected_values:
+    ASTRA_ECM_BRAKE_PEDAL_POS: 192
+  response: 7E804621124C0
 - expected_values:
     ASTRA_ECM_BRAKE_PEDAL_POS: 208
   response: 7E804621124D0

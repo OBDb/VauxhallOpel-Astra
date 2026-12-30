@@ -7,5 +7,5 @@ test_cases:
     ASTRA_CTRL_MODULE_V: 14.591
   response: 7E80562004238FF
 - expected_values:
-    ASTRA_CTRL_MODULE_V: 15.124
-  response: 7E8056200423B14
+    ASTRA_CTRL_MODULE_V: 15.104
+  response: 7E8056200423B00

@@ -4,23 +4,5 @@ test_cases:
     ASTRA_CLU_PEDAL_POS: 0
   response: 7E80462201F00
 - expected_values:
-    ASTRA_CLU_PEDAL_POS: 22.7451
-  response: 7E80462201F3A
-- expected_values:
-    ASTRA_CLU_PEDAL_POS: 54.5098
-  response: 7E80462201F8B
-- expected_values:
-    ASTRA_CLU_PEDAL_POS: 62.35294
-  response: 7E80462201F9F
-- expected_values:
-    ASTRA_CLU_PEDAL_POS: 94.90196
-  response: 7E80462201FF2
-- expected_values:
-    ASTRA_CLU_PEDAL_POS: 96.47059
-  response: 7E80462201FF6
-- expected_values:
-    ASTRA_CLU_PEDAL_POS: 96.86275
-  response: 7E80462201FF7
-- expected_values:
     ASTRA_CLU_PEDAL_POS: 98.03922
   response: 7E80462201FFA

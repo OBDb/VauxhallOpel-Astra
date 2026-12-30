@@ -4,8 +4,11 @@ test_cases:
     ASTRA_EGT2: 8.5
   response: 7E80562303B01E5
 - expected_values:
-    ASTRA_EGT2: 10
-  response: 7E80562303B01F4
+    ASTRA_EGT2: 190.1
+  response: 7E80562303B08FD
 - expected_values:
-    ASTRA_EGT2: 295.2
-  response: 7E80562303B0D18
+    ASTRA_EGT2: 344.6
+  response: 7E80562303B0F06
+- expected_values:
+    ASTRA_EGT2: 373.2
+  response: 7E80562303B1024

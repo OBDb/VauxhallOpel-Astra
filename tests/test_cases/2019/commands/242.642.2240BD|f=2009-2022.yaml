@@ -4,14 +4,5 @@ test_cases:
     ASTRA_STEER_VSS: 0
   response: 642046240BD00
 - expected_values:
-    ASTRA_STEER_VSS: 4
-  response: 642046240BD04
-- expected_values:
-    ASTRA_STEER_VSS: 24
-  response: 642046240BD18
-- expected_values:
-    ASTRA_STEER_VSS: 32
-  response: 642046240BD20
-- expected_values:
-    ASTRA_STEER_VSS: 49
-  response: 642046240BD31
+    ASTRA_STEER_VSS: 54
+  response: 642046240BD36

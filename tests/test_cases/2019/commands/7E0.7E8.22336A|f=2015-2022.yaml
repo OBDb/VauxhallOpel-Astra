@@ -1,23 +1,8 @@
 command_id: 7E0.7E8.22336A|f=2015-2022
 test_cases:
 - expected_values:
-    ASTRA_DPF_SOOT_RAW: 34
-  response: 7E80462336A22
-- expected_values:
-    ASTRA_DPF_SOOT_RAW: 35
-  response: 7E80462336A23
-- expected_values:
-    ASTRA_DPF_SOOT_RAW: 36
-  response: 7E80462336A24
-- expected_values:
-    ASTRA_DPF_SOOT_RAW: 37
-  response: 7E80462336A25
-- expected_values:
-    ASTRA_DPF_SOOT_RAW: 38
-  response: 7E80462336A26
-- expected_values:
-    ASTRA_DPF_SOOT_RAW: 39
-  response: 7E80462336A27
+    ASTRA_DPF_SOOT_RAW: 19
+  response: 7E80462336A13
 - expected_values:
     ASTRA_DPF_SOOT_RAW: 40
   response: 7E80462336A28

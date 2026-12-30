@@ -4,14 +4,5 @@ test_cases:
     ASTRA_ABS_TRANSMITTED_TQ: 0
   response: '6430462403000'
 - expected_values:
-    ASTRA_ABS_TRANSMITTED_TQ: 23.13725
-  response: 643046240303B
-- expected_values:
-    ASTRA_ABS_TRANSMITTED_TQ: 48.23529
-  response: 643046240307B
-- expected_values:
-    ASTRA_ABS_TRANSMITTED_TQ: 57.2549
-  response: '6430462403092'
-- expected_values:
-    ASTRA_ABS_TRANSMITTED_TQ: 61.96078
-  response: 643046240309E
+    ASTRA_ABS_TRANSMITTED_TQ: 87.45098
+  response: 64304624030DF

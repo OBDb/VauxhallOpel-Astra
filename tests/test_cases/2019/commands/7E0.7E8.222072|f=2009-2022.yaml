@@ -4,20 +4,5 @@ test_cases:
     ASTRA_IAT_3: 11
   response: '7E80462207233'
 - expected_values:
-    ASTRA_IAT_3: 12
-  response: '7E80462207234'
-- expected_values:
-    ASTRA_IAT_3: 13
-  response: '7E80462207235'
-- expected_values:
-    ASTRA_IAT_3: 14
-  response: '7E80462207236'
-- expected_values:
-    ASTRA_IAT_3: 15
-  response: '7E80462207237'
-- expected_values:
-    ASTRA_IAT_3: 16
-  response: '7E80462207238'
-- expected_values:
-    ASTRA_IAT_3: 18
-  response: 7E8046220723A
+    ASTRA_IAT_3: 39
+  response: 7E8046220724F

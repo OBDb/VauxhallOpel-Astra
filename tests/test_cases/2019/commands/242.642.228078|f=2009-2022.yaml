@@ -4,8 +4,5 @@ test_cases:
     ASTRA_STEER_BAT_V: 11.7
   response: '6420462807875'
 - expected_values:
-    ASTRA_STEER_BAT_V: 14.4
-  response: '6420462807890'
-- expected_values:
-    ASTRA_STEER_BAT_V: 14.5
-  response: '6420462807891'
+    ASTRA_STEER_BAT_V: 15
+  response: '6420462807896'

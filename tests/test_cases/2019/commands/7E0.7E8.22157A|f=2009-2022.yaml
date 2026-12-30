@@ -6,3 +6,9 @@ test_cases:
     ASTRA_CYL_3_KNOCK: 0
     ASTRA_CYL_4_KNOCK: 0
   response: 7E80562157A0000
+- expected_values:
+    ASTRA_CYL_1_KNOCK: 0
+    ASTRA_CYL_2_KNOCK: 0
+    ASTRA_CYL_3_KNOCK: 0
+    ASTRA_CYL_4_KNOCK: 0
+  response: 7E80562157A8000

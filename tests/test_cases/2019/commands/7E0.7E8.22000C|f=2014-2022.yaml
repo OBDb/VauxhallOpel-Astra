@@ -4,8 +4,5 @@ test_cases:
     ASTRA_RPM: 0
   response: 7E80562000C0000
 - expected_values:
-    ASTRA_RPM: 1917.5
-  response: 7E80562000C1DF6
-- expected_values:
-    ASTRA_RPM: 2088
-  response: 7E80562000C20A0
+    ASTRA_RPM: 2623.75
+  response: 7E80562000C28FF

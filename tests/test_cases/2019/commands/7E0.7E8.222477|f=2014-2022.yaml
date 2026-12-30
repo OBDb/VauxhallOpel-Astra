@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.222477|f=2014-2022
 test_cases:
 - expected_values:
+    ASTRA_BAT_ST_FUNCTION: 8.35
+  response: 7E804622477A7
+- expected_values:
     ASTRA_BAT_ST_FUNCTION: 8.4
   response: 7E804622477A8
+- expected_values:
+    ASTRA_BAT_ST_FUNCTION: 8.45
+  response: 7E804622477A9
+- expected_values:
+    ASTRA_BAT_ST_FUNCTION: 8.5
+  response: 7E804622477AA

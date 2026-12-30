@@ -4,17 +4,5 @@ test_cases:
     ASTRA_FR_WHL_SPD: 0
   response: '6430462405200'
 - expected_values:
-    ASTRA_FR_WHL_SPD: 5.01961
-  response: '6430462405208'
-- expected_values:
-    ASTRA_FR_WHL_SPD: 21.33333
-  response: '6430462405222'
-- expected_values:
-    ASTRA_FR_WHL_SPD: 36.39216
-  response: 643046240523A
-- expected_values:
-    ASTRA_FR_WHL_SPD: 47.05882
-  response: 643046240524B
-- expected_values:
     ASTRA_FR_WHL_SPD: 53.33334
   response: '6430462405255'

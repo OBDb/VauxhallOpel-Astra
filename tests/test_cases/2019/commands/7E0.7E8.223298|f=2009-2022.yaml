@@ -4,11 +4,11 @@ test_cases:
     ASTRA_BOOST_P: 99.39
   response: 7E80562329826D3
 - expected_values:
-    ASTRA_BOOST_P: 99.82
-  response: 7E80562329826FE
-- expected_values:
     ASTRA_BOOST_P: 99.85
   response: '7E8056232982701'
 - expected_values:
-    ASTRA_BOOST_P: 118.07
-  response: 7E8056232982E1F
+    ASTRA_BOOST_P: 110.07
+  response: 7E8056232982AFF
+- expected_values:
+    ASTRA_BOOST_P: 132.59
+  response: 7E80562329833CB

@@ -15,3 +15,18 @@ test_cases:
 - expected_values:
     ASTRA_BAT_ST_CHG: 49.01961
   response: 7E8046224797D
+- expected_values:
+    ASTRA_BAT_ST_CHG: 49.41176
+  response: 7E8046224797E
+- expected_values:
+    ASTRA_BAT_ST_CHG: 49.80392
+  response: 7E8046224797F
+- expected_values:
+    ASTRA_BAT_ST_CHG: 50.19608
+  response: '7E80462247980'
+- expected_values:
+    ASTRA_BAT_ST_CHG: 50.58824
+  response: '7E80462247981'
+- expected_values:
+    ASTRA_BAT_ST_CHG: 50.98039
+  response: '7E80462247982'

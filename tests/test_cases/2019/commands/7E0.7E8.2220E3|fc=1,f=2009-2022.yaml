@@ -4,8 +4,8 @@ test_cases:
     ASTRA_BP_ACT: 0
   response: 7E8056220E30000
 - expected_values:
-    ASTRA_BP_ACT: 18.47
-  response: 7E8056220E30737
+    ASTRA_BP_ACT: 2.41
+  response: 7E8056220E300F1
 - expected_values:
-    ASTRA_BP_ACT: 19.58
-  response: 7E8056220E307A6
+    ASTRA_BP_ACT: 31.94
+  response: 7E8056220E30C7A

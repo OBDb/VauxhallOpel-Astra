@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     ASTRA_TOTAL_MISFIRE: 6
   response: '7E80462120006'
+- expected_values:
+    ASTRA_TOTAL_MISFIRE: 8
+  response: '7E80462120008'
+- expected_values:
+    ASTRA_TOTAL_MISFIRE: 12
+  response: 7E8046212000C

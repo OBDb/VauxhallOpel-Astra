@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     ASTRA_ABS_P_SENS: 0.45098
   response: '6430462407017'
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.47059
+  response: '6430462407018'
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.5098
+  response: 643046240701A
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.58824
+  response: 643046240701E
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.62745
+  response: '6430462407020'
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.70588
+  response: '6430462407024'
+- expected_values:
+    ASTRA_ABS_P_SENS: 0.78431
+  response: '6430462407028'

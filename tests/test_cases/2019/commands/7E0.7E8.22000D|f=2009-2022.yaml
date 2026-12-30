@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ASTRA_VSS: 56
   response: 7E80462000D38
+- expected_values:
+    ASTRA_VSS: null
+  response: 7E80462000DFF

@@ -4,5 +4,8 @@ test_cases:
     ASTRA_TEST_BOOST_VACUUM: 0
   response: 7E80562208B0000
 - expected_values:
+    ASTRA_TEST_BOOST_VACUUM: 2042.375
+  response: 7E80562208BFF4C
+- expected_values:
     ASTRA_TEST_BOOST_VACUUM: 2047
   response: 7E80562208BFFFF

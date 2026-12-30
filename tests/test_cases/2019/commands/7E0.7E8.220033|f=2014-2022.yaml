@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.220033|f=2014-2022
 test_cases:
 - expected_values:
+    ASTRA_ABS_ATMOSPERIC_P: 99
+  response: '7E80462003363'
+- expected_values:
     ASTRA_ABS_ATMOSPERIC_P: 100
   response: '7E80462003364'

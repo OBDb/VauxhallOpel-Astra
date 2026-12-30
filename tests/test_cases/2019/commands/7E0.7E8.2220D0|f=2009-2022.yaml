@@ -4,6 +4,9 @@ test_cases:
     ASTRA_IGN_INPUT_ON_OFF_V2: 0
   response: 7E8046220D000
 - expected_values:
+    ASTRA_IGN_INPUT_ON_OFF_V2: 64
+  response: 7E8046220D040
+- expected_values:
     ASTRA_IGN_INPUT_ON_OFF_V2: 128
   response: 7E8046220D080
 - expected_values:

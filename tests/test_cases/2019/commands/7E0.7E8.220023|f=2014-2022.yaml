@@ -4,8 +4,8 @@ test_cases:
     ASTRA_FUEL_RAIL_P: 0.03
   response: '7E8056200230003'
 - expected_values:
-    ASTRA_FUEL_RAIL_P: 30.31
-  response: 7E8056200230BD7
+    ASTRA_FUEL_RAIL_P: 30.55
+  response: 7E8056200230BEF
 - expected_values:
     ASTRA_FUEL_RAIL_P: 35.85
   response: 7E8056200230E01

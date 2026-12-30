@@ -4,8 +4,8 @@ test_cases:
     ASTRA_TEST_CRANK: 0
   response: '7E8056214210000'
 - expected_values:
-    ASTRA_TEST_CRANK: 1011
-  response: 7E80562142103F3
+    ASTRA_TEST_CRANK: 2303
+  response: 7E80562142108FF
 - expected_values:
     ASTRA_TEST_CRANK: 2794
   response: 7E8056214210AEA

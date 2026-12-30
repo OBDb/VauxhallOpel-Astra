@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     ASTRA_AIR_TEMP_AMBIENT_2: 10
   response: 7E80462232C32
+- expected_values:
+    ASTRA_AIR_TEMP_AMBIENT_2: 11
+  response: 7E80462232C33
+- expected_values:
+    ASTRA_AIR_TEMP_AMBIENT_2: 12
+  response: 7E80462232C34
+- expected_values:
+    ASTRA_AIR_TEMP_AMBIENT_2: 13
+  response: 7E80462232C35
+- expected_values:
+    ASTRA_AIR_TEMP_AMBIENT_2: 14
+  response: 7E80462232C36

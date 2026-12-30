@@ -5,7 +5,19 @@ test_cases:
   response: '641056280570000'
 - expected_values:
     ASTRA_BCM_BRAKE_LIGHTS_241: 0
+  response: '641056280570008'
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_241: 0
   response: '641056280570018'
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_241: 1
+  response: 64105628057021C
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_241: 0
+  response: '641056280571418'
 - expected_values:
     ASTRA_BCM_BRAKE_LIGHTS_241: 0
   response: 64105628057B118
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_241: 1
+  response: 64105628057B31C

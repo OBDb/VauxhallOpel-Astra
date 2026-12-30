@@ -13,5 +13,17 @@ test_cases:
     ASTRA_BCM_BAT_ST_CHG: 48.43824
   response: 641056290F83E00
 - expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 48.82887
+  response: 641056290F83E80
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 49.2195
+  response: 641056290F83F00
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 50.00076
+  response: 641056290F84000
+- expected_values:
+    ASTRA_BCM_BAT_ST_CHG: 50.39139
+  response: 641056290F84080
+- expected_values:
     ASTRA_BCM_BAT_ST_CHG: 65.00038
   response: 641056290F85333

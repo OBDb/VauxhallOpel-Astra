@@ -1,14 +1,8 @@
 command_id: 243.643.22402D|f=2009-2022
 test_cases:
 - expected_values:
-    ASTRA_ABS_V: 11.859
-  response: 6430462402DB1
+    ASTRA_ABS_V: 11.792
+  response: 6430462402DB0
 - expected_values:
-    ASTRA_ABS_V: 14.405
-  response: 6430462402DD7
-- expected_values:
-    ASTRA_ABS_V: 14.472
-  response: 6430462402DD8
-- expected_values:
-    ASTRA_ABS_V: 14.539
-  response: 6430462402DD9
+    ASTRA_ABS_V: 14.941
+  response: 6430462402DDF

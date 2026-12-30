@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.222301|f=2009-2022
 test_cases:
 - expected_values:
-    ASTRA_HUMIDITY: 58.03922
-  response: '7E80462230194'
+    ASTRA_HUMIDITY: 21.96078
+  response: '7E80462230138'
 - expected_values:
     ASTRA_HUMIDITY: 77.2549
   response: 7E804622301C5

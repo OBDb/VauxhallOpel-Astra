@@ -4,17 +4,8 @@ test_cases:
     ASTRA_STEER_STEER_ANG_RAW: 1
   response: '642056240740001'
 - expected_values:
-    ASTRA_STEER_STEER_ANG_RAW: 53
-  response: '642056240740035'
+    ASTRA_STEER_STEER_ANG_RAW: 65380
+  response: 64205624074FF64
 - expected_values:
-    ASTRA_STEER_STEER_ANG_RAW: 133
-  response: '642056240740085'
-- expected_values:
-    ASTRA_STEER_STEER_ANG_RAW: 2598
-  response: 642056240740A26
-- expected_values:
-    ASTRA_STEER_STEER_ANG_RAW: 4612
-  response: '642056240741204'
-- expected_values:
-    ASTRA_STEER_STEER_ANG_RAW: 65525
-  response: 64205624074FFF5
+    ASTRA_STEER_STEER_ANG_RAW: 65533
+  response: 64205624074FFFD

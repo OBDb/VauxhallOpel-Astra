@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     ASTRA_CLU_PEDAL_RELEASE: 3.96078
   response: 7E80462201ECA
+- expected_values:
+    ASTRA_CLU_PEDAL_RELEASE: 4.05882
+  response: 7E80462201ECF
+- expected_values:
+    ASTRA_CLU_PEDAL_RELEASE: 4.15686
+  response: 7E80462201ED4
+- expected_values:
+    ASTRA_CLU_PEDAL_RELEASE: 4.2549
+  response: 7E80462201ED9

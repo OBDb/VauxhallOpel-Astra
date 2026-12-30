@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     ASTRA_DIST_SINCE_DTC_CLEAR: 55200
   response: 7E805620031D7A0
+- expected_values:
+    ASTRA_DIST_SINCE_DTC_CLEAR: 55204
+  response: 7E805620031D7A4
+- expected_values:
+    ASTRA_DIST_SINCE_DTC_CLEAR: 55208
+  response: 7E805620031D7A8

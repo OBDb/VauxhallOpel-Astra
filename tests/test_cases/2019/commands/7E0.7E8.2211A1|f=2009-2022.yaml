@@ -4,8 +4,8 @@ test_cases:
     ASTRA_RUNTM: 0
   response: 7E8056211A10000
 - expected_values:
-    ASTRA_RUNTM: 242
-  response: 7E8056211A100F2
+    ASTRA_RUNTM: 511
+  response: 7E8056211A101FF
 - expected_values:
     ASTRA_RUNTM: 515
   response: 7E8056211A10203

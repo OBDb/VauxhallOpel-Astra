@@ -4,23 +4,5 @@ test_cases:
     ASTRA_IGN_1_V: 0
   response: '7E80462114100'
 - expected_values:
-    ASTRA_IGN_1_V: 11.8
-  response: '7E80462114176'
-- expected_values:
-    ASTRA_IGN_1_V: 14.4
-  response: '7E80462114190'
-- expected_values:
-    ASTRA_IGN_1_V: 14.5
-  response: '7E80462114191'
-- expected_values:
-    ASTRA_IGN_1_V: 14.6
-  response: '7E80462114192'
-- expected_values:
-    ASTRA_IGN_1_V: 14.7
-  response: '7E80462114193'
-- expected_values:
-    ASTRA_IGN_1_V: 15
-  response: '7E80462114196'
-- expected_values:
-    ASTRA_IGN_1_V: 15.1
-  response: '7E80462114197'
+    ASTRA_IGN_1_V: 15.3
+  response: '7E80462114199'

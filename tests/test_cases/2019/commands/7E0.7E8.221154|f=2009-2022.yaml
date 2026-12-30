@@ -4,5 +4,5 @@ test_cases:
     ASTRA_EOT_CALC: 10
   response: '7E80462115432'
 - expected_values:
-    ASTRA_EOT_CALC: 54
-  response: 7E8046211545E
+    ASTRA_EOT_CALC: 79
+  response: '7E80462115477'

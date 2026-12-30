@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.22208A|f=2014-2022
 test_cases:
 - expected_values:
-    ASTRA_BOOST_INT_P: 27.71875
-  response: 7E80562208A0377
+    ASTRA_BOOST_INT_P: 22.65625
+  response: 7E80562208A02D5
 - expected_values:
-    ASTRA_BOOST_INT_P: 40.125
-  response: 7E80562208A0504
+    ASTRA_BOOST_INT_P: 24.09375
+  response: 7E80562208A0303
 - expected_values:
-    ASTRA_BOOST_INT_P: 95.625
-  response: 7E80562208A0BF4
+    ASTRA_BOOST_INT_P: 39.90625
+  response: 7E80562208A04FD
 - expected_values:
-    ASTRA_BOOST_INT_P: 117.84375
-  response: 7E80562208A0EBB
+    ASTRA_BOOST_INT_P: 132.125
+  response: 7E80562208A1084

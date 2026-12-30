@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222007|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_ABS_P_SENS_7E0: 3.90196
+  response: 7E804622007C7
+- expected_values:
+    ASTRA_ABS_P_SENS_7E0: 3.92157
+  response: 7E804622007C8

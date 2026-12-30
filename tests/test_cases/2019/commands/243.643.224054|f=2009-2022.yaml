@@ -1,0 +1,17 @@
+command_id: 243.643.224054|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_RL_WHL_SPD: 0
+  response: '6430462405400'
+- expected_values:
+    ASTRA_RL_WHL_SPD: 3.13725
+  response: '6430462405405'
+- expected_values:
+    ASTRA_RL_WHL_SPD: 21.33333
+  response: '6430462405422'
+- expected_values:
+    ASTRA_RL_WHL_SPD: 37.01961
+  response: 643046240543B
+- expected_values:
+    ASTRA_RL_WHL_SPD: 52.07843
+  response: '6430462405453'

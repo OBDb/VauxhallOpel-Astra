@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22114D|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_GEN_ROTOR_EXCITATION: 0
+  response: 7E80462114D00
+- expected_values:
+    ASTRA_GEN_ROTOR_EXCITATION: 51.37255
+  response: 7E80462114D83

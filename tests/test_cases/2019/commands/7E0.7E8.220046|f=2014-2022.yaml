@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220046|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_AAT_7E0: 10
+  response: '7E80462004632'

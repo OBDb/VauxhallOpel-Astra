@@ -1,0 +1,5 @@
+command_id: 243.643.224159|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ABS_VACUUM_SENS: 0
+  response: '6430462415900'

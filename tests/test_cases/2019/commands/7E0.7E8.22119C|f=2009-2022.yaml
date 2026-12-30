@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22119C|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_TRACTION_CTRL_IGN: 0
+  response: 7E80462119C00
+- expected_values:
+    ASTRA_TRACTION_CTRL_IGN: 52.23529
+  response: 7E80462119C94

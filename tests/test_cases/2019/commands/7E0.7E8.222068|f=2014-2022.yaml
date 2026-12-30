@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222068|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_TOT_ENG_ECU_OP_TIME: 4997.28722
+  response: 7E8076220680112825A
+- expected_values:
+    ASTRA_TOT_ENG_ECU_OP_TIME: 4997.32972
+  response: 7E807622068011282F3
+- expected_values:
+    ASTRA_TOT_ENG_ECU_OP_TIME: 4997.40528
+  response: '7E80762206801128403'

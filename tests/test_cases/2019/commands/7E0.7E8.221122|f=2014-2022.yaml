@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221122|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_RADIATOR_FAN_SPD_RAW: 0
+  response: '7E80462112200'

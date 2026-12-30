@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22247A|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_HOOD_SWITCH: 0
+  response: 7E80462247A00

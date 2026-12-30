@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221154|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_EOT_CALC: 10
+  response: '7E80462115432'
+- expected_values:
+    ASTRA_EOT_CALC: 54
+  response: 7E8046211545E

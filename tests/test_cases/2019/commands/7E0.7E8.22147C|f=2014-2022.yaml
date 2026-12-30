@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22147C|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 0
+  response: 7E80462147C00
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 15.29412
+  response: 7E80462147C27
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 15.68627
+  response: 7E80462147C28
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 16.47059
+  response: 7E80462147C2A
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 16.86275
+  response: 7E80462147C2B
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 31.76471
+  response: 7E80462147C51
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 32.54902
+  response: 7E80462147C53
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 32.94118
+  response: 7E80462147C54
+- expected_values:
+    ASTRA_FUEL_CTRL_COMMAND_P: 42.35294
+  response: 7E80462147C6C

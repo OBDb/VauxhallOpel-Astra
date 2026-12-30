@@ -1,0 +1,14 @@
+command_id: 241.641.22C05C|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_TIRE_LEFT_FRONT: 100
+  response: 6410762C05C00000000
+- expected_values:
+    ASTRA_BCM_TIRE_LEFT_FRONT: 98.26549
+  response: 6410762C05C0000493E
+- expected_values:
+    ASTRA_BCM_TIRE_LEFT_FRONT: 97.96947
+  response: 6410762C05C000055BE
+- expected_values:
+    ASTRA_BCM_TIRE_LEFT_FRONT: 96.19334
+  response: 6410762C05C0000A0BE

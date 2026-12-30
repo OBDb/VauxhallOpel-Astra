@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22131F|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 0
+  response: 7E80562131F0000
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 9.78516
+  response: 7E80562131F01F5
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 10.64453
+  response: 7E80562131F0221
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 12.85156
+  response: 7E80562131F0292
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 14.94141
+  response: 7E80562131F02FD
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 14.96094
+  response: 7E80562131F02FE
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 24.82422
+  response: 7E80562131F04F7
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 27.91016
+  response: 7E80562131F0595
+- expected_values:
+    ASTRA_ACCEL_PEDAL_POS: 40.15625
+  response: 7E80562131F0808

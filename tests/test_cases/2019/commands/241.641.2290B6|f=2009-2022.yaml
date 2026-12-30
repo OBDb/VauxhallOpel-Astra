@@ -1,0 +1,20 @@
+command_id: 241.641.2290B6|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_RIGHT_PWM: 0
+  response: 641056290B60000
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_RIGHT_PWM: 25.04616
+  response: 641056290B6200F
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_RIGHT_PWM: 26.04715
+  response: 641056290B62157
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_RIGHT_PWM: 26.19669
+  response: 641056290B62188
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_RIGHT_PWM: 84.11994
+  response: 641056290B66BAC
+- expected_values:
+    ASTRA_BCM_BRAKE_LIGHTS_RIGHT_PWM: 84.17487
+  response: 641056290B66BBE

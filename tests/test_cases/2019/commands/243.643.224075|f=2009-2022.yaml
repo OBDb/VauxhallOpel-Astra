@@ -1,0 +1,10 @@
+command_id: 243.643.224075|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ABS_BRAKE_PEDAL: 0
+    ASTRA_ABS_LOW_BRAKE_FLUID: 0
+  response: '6430462407560'
+- expected_values:
+    ASTRA_ABS_BRAKE_PEDAL: 1
+    ASTRA_ABS_LOW_BRAKE_FLUID: 0
+  response: '64304624075E0'

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221123|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_AC_CLU_CMD: 0
+  response: '7E80462112300'
+- expected_values:
+    ASTRA_AC_CLU_CMD: 16
+  response: '7E80462112310'
+- expected_values:
+    ASTRA_AC_CLU_CMD: 144
+  response: '7E80462112390'

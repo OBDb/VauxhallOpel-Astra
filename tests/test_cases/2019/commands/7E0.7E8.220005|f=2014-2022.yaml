@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220005|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_ECT: 10
+  response: '7E80462000532'
+- expected_values:
+    ASTRA_ECT: 67
+  response: 7E8046200056B

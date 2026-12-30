@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22135F|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_MIL_CAUSE: 21
+  response: 7E80462135F15

@@ -1,0 +1,5 @@
+command_id: 243.643.22402F|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ABS_REQUIRED_TQ: 0
+  response: 6430462402F00

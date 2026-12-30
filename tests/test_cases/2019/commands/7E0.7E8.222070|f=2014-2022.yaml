@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222070|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_POWER_LIM_HISTORY: 11
+  response: 7E8046220700B

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222056|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_ENG_CTRL_MODULE_V_5V_3: 5.01302
+  response: 7E804622056E8

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221564|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_AC_HIGH_SIDE_P: 54.54
+  response: 7E8046215641B
+- expected_values:
+    ASTRA_AC_HIGH_SIDE_P: 103.02
+  response: '7E80462156433'

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22000D|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_VSS: 0
+  response: 7E80462000D00
+- expected_values:
+    ASTRA_VSS: 56
+  response: 7E80462000D38

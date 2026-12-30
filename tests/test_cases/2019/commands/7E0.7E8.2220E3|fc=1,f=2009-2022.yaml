@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2220E3|fc=1,f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BP_ACT: 0
+  response: 7E8056220E30000
+- expected_values:
+    ASTRA_BP_ACT: 18.47
+  response: 7E8056220E30737
+- expected_values:
+    ASTRA_BP_ACT: 19.58
+  response: 7E8056220E307A6

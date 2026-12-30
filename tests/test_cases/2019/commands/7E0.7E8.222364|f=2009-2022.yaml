@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222364|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ACTIVE_GRILLE: 100
+  response: 7E804622364FF

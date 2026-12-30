@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22201C|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_CLU_PEDAL_DEPRESSED: 1.33333
+  response: 7E80462201C44

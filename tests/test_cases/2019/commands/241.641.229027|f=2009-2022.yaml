@@ -1,0 +1,8 @@
+command_id: 241.641.229027|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_RAIN_SENS: 0
+  response: '6410462902702'
+- expected_values:
+    ASTRA_BCM_RAIN_SENS: 0
+  response: '6410462902707'

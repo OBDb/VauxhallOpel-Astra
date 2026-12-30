@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221152|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_EGR_POS_SENS: 0
+  response: '7E80462115200'

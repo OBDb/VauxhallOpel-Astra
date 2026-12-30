@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220042|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_CTRL_MODULE_V: 0
+  response: '7E8056200420000'
+- expected_values:
+    ASTRA_CTRL_MODULE_V: 14.591
+  response: 7E80562004238FF
+- expected_values:
+    ASTRA_CTRL_MODULE_V: 15.124
+  response: 7E8056200423B14

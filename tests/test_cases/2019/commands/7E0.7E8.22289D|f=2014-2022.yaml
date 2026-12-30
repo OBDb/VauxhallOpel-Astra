@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22289D|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_GEAR_SHIFT_SENS_ON: 0
+  response: 7E80462289D00
+- expected_values:
+    ASTRA_GEAR_SHIFT_SENS_ON: 1
+  response: 7E80462289D01
+- expected_values:
+    ASTRA_GEAR_SHIFT_SENS_ON: 5
+  response: 7E80462289D05

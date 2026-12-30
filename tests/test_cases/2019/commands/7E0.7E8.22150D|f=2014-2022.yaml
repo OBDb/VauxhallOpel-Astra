@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22150D|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_P: 7.8165
+  response: 7E80462150DC1
+- expected_values:
+    ASTRA_BRAKE_BOOSTER_P: 9.7605
+  response: 7E80462150DF1

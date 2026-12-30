@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220023|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_FUEL_RAIL_P: 0.03
+  response: '7E8056200230003'
+- expected_values:
+    ASTRA_FUEL_RAIL_P: 30.31
+  response: 7E8056200230BD7
+- expected_values:
+    ASTRA_FUEL_RAIL_P: 35.85
+  response: 7E8056200230E01

@@ -1,0 +1,14 @@
+command_id: 241.641.22C05F|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_TIRE_RIGHT_REAR: 100
+  response: 6410762C05F00000000
+- expected_values:
+    ASTRA_BCM_TIRE_RIGHT_REAR: 98.75116
+  response: 6410762C05F000034BC
+- expected_values:
+    ASTRA_BCM_TIRE_RIGHT_REAR: 98.48751
+  response: 6410762C05F00003FDE
+- expected_values:
+    ASTRA_BCM_TIRE_RIGHT_REAR: 96.65125
+  response: 6410762C05F00008D68

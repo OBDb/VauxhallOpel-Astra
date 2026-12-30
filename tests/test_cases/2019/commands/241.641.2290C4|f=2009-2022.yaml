@@ -1,0 +1,20 @@
+command_id: 241.641.2290C4|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_LOW_BEAM_RIGHT: 0
+  response: 641056290C40000
+- expected_values:
+    ASTRA_BCM_LOW_BEAM_RIGHT: 83.68353
+  response: 641056290C46B1D
+- expected_values:
+    ASTRA_BCM_LOW_BEAM_RIGHT: 86.6041
+  response: 641056290C46EDA
+- expected_values:
+    ASTRA_BCM_LOW_BEAM_RIGHT: 86.76585
+  response: 641056290C46F0F
+- expected_values:
+    ASTRA_BCM_LOW_BEAM_RIGHT: 86.81163
+  response: 641056290C46F1E
+- expected_values:
+    ASTRA_BCM_LOW_BEAM_RIGHT: 86.89403
+  response: 641056290C46F39

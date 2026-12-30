@@ -1,0 +1,20 @@
+command_id: 241.641.2290C7|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_BCM_SIDE_LIGHT_RIGHT: 0
+  response: 641056290C70000
+- expected_values:
+    ASTRA_BCM_SIDE_LIGHT_RIGHT: 77.3724
+  response: 641056290C76309
+- expected_values:
+    ASTRA_BCM_SIDE_LIGHT_RIGHT: 79.63989
+  response: 641056290C765F0
+- expected_values:
+    ASTRA_BCM_SIDE_LIGHT_RIGHT: 79.65209
+  response: 641056290C765F4
+- expected_values:
+    ASTRA_BCM_SIDE_LIGHT_RIGHT: 79.70397
+  response: 641056290C76605
+- expected_values:
+    ASTRA_BCM_SIDE_LIGHT_RIGHT: 79.96033
+  response: 641056290C76659

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222479|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_BAT_ST_CHG: 47.45098
+  response: '7E80462247979'
+- expected_values:
+    ASTRA_BAT_ST_CHG: 47.84314
+  response: 7E8046224797A
+- expected_values:
+    ASTRA_BAT_ST_CHG: 48.23529
+  response: 7E8046224797B
+- expected_values:
+    ASTRA_BAT_ST_CHG: 48.62745
+  response: 7E8046224797C
+- expected_values:
+    ASTRA_BAT_ST_CHG: 49.01961
+  response: 7E8046224797D

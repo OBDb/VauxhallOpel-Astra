@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2220F3|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_DPF_TIME_SINCE_REGEN: 8738
+  response: 7E8056220F3FFFF

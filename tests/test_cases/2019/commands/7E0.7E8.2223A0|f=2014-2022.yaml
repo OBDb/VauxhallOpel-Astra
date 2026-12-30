@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2223A0|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_CYL_HEAD_T: -40
+  response: 7E8046223A000

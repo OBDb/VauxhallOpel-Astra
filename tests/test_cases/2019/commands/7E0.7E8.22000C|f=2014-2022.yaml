@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22000C|f=2014-2022
+test_cases:
+- expected_values:
+    ASTRA_RPM: 0
+  response: 7E80562000C0000
+- expected_values:
+    ASTRA_RPM: 1917.5
+  response: 7E80562000C1DF6
+- expected_values:
+    ASTRA_RPM: 2088
+  response: 7E80562000C20A0

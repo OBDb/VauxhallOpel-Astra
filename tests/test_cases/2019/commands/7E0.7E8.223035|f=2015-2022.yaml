@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.223035|f=2015-2022
+test_cases:
+- expected_values:
+    ASTRA_DPF_DP_V_RAW: 16
+  response: '7E80462303510'
+- expected_values:
+    ASTRA_DPF_DP_V_RAW: 34
+  response: '7E80462303522'

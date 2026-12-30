@@ -1,0 +1,5 @@
+command_id: 243.643.224071|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_ABS_PMP_V: 0
+  response: '6430462407100'

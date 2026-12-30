@@ -1,0 +1,11 @@
+command_id: 242.642.228078|f=2009-2022
+test_cases:
+- expected_values:
+    ASTRA_STEER_BAT_V: 11.7
+  response: '6420462807875'
+- expected_values:
+    ASTRA_STEER_BAT_V: 14.4
+  response: '6420462807890'
+- expected_values:
+    ASTRA_STEER_BAT_V: 14.5
+  response: '6420462807891'
